@@ -23,4 +23,4 @@ HabitRPG has a simple API for up-scoring and down-scoring third party Habits: ``
 
 #TODO
  * Use authentication tokens to authorize user.
- * I'm still debating implementing the typical REST resources: ```user/:uid``` ```user/:uid/tasks``` ```user/:uid/tasks/:tid```. Will eventually need them it for mobile; however, because death and task-scores are handled by game tokens, I don't want third-party services to offer cheats for the user.
+ * I'm still debating implementing the typical REST resources: ```user/:uid``` ```user/:uid/tasks``` ```user/:uid/tasks/:tid```. Will eventually need them for mobile; however, because death and task-scores are handled by in-game tokens, I don't want third-party services to offer "cheats" for the user.
