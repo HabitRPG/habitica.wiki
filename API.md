@@ -1,4 +1,4 @@
-HabitRPG has a simple API for up-scoring and down-scoring third-party Habits: ```POST /users/:userId/tasks/:taskId/:direction```. This API is currently used in the [Chrome extension](https://chrome.google.com/webstore/detail/habitrpg/pidkmpibnnnhneohdgjclfdjpijggmjj), and you can use it wherever (eg, I'm using it in my [Pomodoro scripts](https://www.evernote.com/shard/s17/sh/9cd765e9-9b5e-44ff-a3e1-b46691c3f593/4ab39c1fca3fe6d54c831dfe6550bf5d)).
+HabitRPG has a simple API for up-scoring and down-scoring third party Habits: ```POST /users/:userId/tasks/:taskId/:direction```. This API is currently used in the [Chrome extension](https://chrome.google.com/webstore/detail/habitrpg/pidkmpibnnnhneohdgjclfdjpijggmjj), and you can use it wherever (eg, I'm using it in my [Pomodoro scripts](https://www.evernote.com/shard/s17/sh/9cd765e9-9b5e-44ff-a3e1-b46691c3f593/4ab39c1fca3fe6d54c831dfe6550bf5d)).
 
 ## Example
 
@@ -12,7 +12,7 @@ HabitRPG has a simple API for up-scoring and down-scoring third-party Habits: ``
 
  * POST to the URL ```/users/:userId/tasks/:taskId/:direction``` where ```:userId``` is your user-id, ```:direction``` is 'up' or 'down', and ```:taskId``` I'll explain now.
 
- * ```:taskId``` is a unique identifier for a task, which you make up, consisting of lowercase letters. Try to make it something common, like 'productivity' or 'fitness' - because other services can piggy-back off *your* task. For example, the Chrome extension down-scores a 'productivity' task when you visit vice websites (reddit, 9gag, etc). However, Pomodoro up-scores 'productivity' when you complete a task. So the two services share a single task to score your overall productivity.
+   * ```:taskId``` is a unique identifier for a task, which you make up, consisting of lowercase letters. Try to make it something common, like 'productivity' or 'fitness' - because other services may piggy-back off *your* task. For example, the Chrome extension down-scores a ```productivity``` task when you visit vice websites (reddit, 9gag, etc). However, Pomodoro up-scores ```productivity``` when you complete a task. So the two services share a single task to score your overall productivity. If it doesn't exist yet, it is created the first time you POST to this URL.
 
  * Optional POST body parameters: ```title```, ```service```, ```icon```. 
    * ```title``` will label the task if it hasn't already been labeled. First-come first-server here, and it's not all that important because the user can change it anyway. It defaults to the task id (eg, 'productivity')
