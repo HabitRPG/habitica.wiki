@@ -11,8 +11,9 @@ HabitRPG has a simple API for up-scoring and down-scoring third party Habits: ``
 
 ## How it works
 
- * POST to the URL ```/users/:userId/tasks/:taskId/:direction``` where ```:userId``` is your user-id, ```:direction``` is 'up' or 'down', and ```:taskId``` I'll explain now.
-
+ * POST to the URL ```/users/:userId/tasks/:taskId/:direction```
+   * ```:userId``` is your user-id
+   * ```:direction``` is 'up' or 'down'
    * ```:taskId``` is a unique identifier for a task, which you make up, consisting of lowercase letters. Try to make it something common, like 'productivity' or 'fitness' - because other services may piggy-back off *your* task. For example, the Chrome extension down-scores a ```productivity``` task when you visit vice websites (reddit, 9gag, etc). However, Pomodoro up-scores ```productivity``` when you complete a task. So the two services share a single task to score your overall productivity. If it doesn't exist yet, it is created the first time you POST to this URL.
 
  * Optional POST body parameters: ```title```, ```service```, ```icon```. 
