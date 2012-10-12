@@ -20,3 +20,7 @@ HabitRPG has a simple API for up-scoring and down-scoring third party Habits: ``
    * ```title``` will label the task if it hasn't already been labeled. First-come first-server here, and it's not all that important because the user can change it anyway. It defaults to the task id (eg, 'productivity')
    * ```service``` should be something to identify your service. Eg, 'pomodoro' or 'chrome-extension'. **TODO** Not yet implemented
    * ```icon``` - a URL to a favicon for your service. **TODO** not yet implemented
+
+#TODO
+ * Use authentication tokens to authorize user.
+ * I'm still debating implementing the typical REST resources: ```user/:uid``` ```user/:uid/tasks``` ```user/:uid/tasks/:tid```. Will eventually need them it for mobile; however, because death and task-scores are handled by game tokens, I don't want third-party services to offer cheats for the user.
