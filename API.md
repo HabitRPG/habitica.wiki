@@ -18,5 +18,5 @@ HabitRPG has a simple API for up-scoring and down-scoring third party Habits: ``
 
  * Optional POST body parameters: ```title```, ```service```, ```icon```. 
    * ```title``` will label the task if it hasn't already been labeled. First-come first-server here, and it's not all that important because the user can change it anyway. It defaults to the task id (eg, 'productivity')
-   * ```service``` should be something to identify your service. Eg, 'pomodoro' or 'chrome-extension'. _TODO_ Not yet implemented
-   * ```icon``` - a URL to a favicon for your service. _TODO_ not yet implemented
+   * ```service``` should be something to identify your service. Eg, 'pomodoro' or 'chrome-extension'. **TODO** Not yet implemented
+   * ```icon``` - a URL to a favicon for your service. **TODO** not yet implemented
