@@ -15,3 +15,6 @@ Non-completed Todos won't hurt you, but they will become more valuable over time
 
 ##Rewards
 As you complete goals, you earn gold to buy rewards. Buy them liberally - rewards are integral in forming good habits. But only buy if you have enough gold - you lose HP otherwise.
+
+###Item Store
+After you've played for a while, you unlock the **Item Store** under the rewards column. You can now buy weapons, armor, potions, etc. Armor decreases HP loss (by an increasing amount wich each upgrade). Weapons increase experience gain. Potions recover 15 HP.
