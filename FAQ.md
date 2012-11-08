@@ -4,7 +4,7 @@ Habit tracking is keeping tabs on all your habits to help you improve. It is to 
 There are many habit-tracking apps, but HabitRPG takes a different spin: treating your goals and habits like a Role Playing Game (RPG). If you've played RPGs growing up, this app will make sense to you; otherwise, it may be overwhelming at first. Be sure to follow the tutorial when you first load the website. If it's still not your cup of tea, checkout [Trackers vs Lifehackers](http://blog.beeminder.com/trackhack/) for alternatives.
 
 ##How does it work?
-See the [How Does it Work](https://github.com/lefnire/habitrpg/wiki/How-Does-it-Work) page.
+See the [How Does it Work](https://github.com/lefnire/habitrpg/wiki/How-Does-it-Work%3F) page.
 
 ##How do I reset?
 Many people have requested the ability to start completely from scratch. This is highly discouraged because you'll lose historical data, which is useful for graphing your progress over time. However, some people find it useful in the beginning after playing with the app for a while - once they've become accustomed to how things work, they want to start playing "for real". To do this, make sure you're logged in and click the profile drop-down in the top-right corner, then click "Reset".
