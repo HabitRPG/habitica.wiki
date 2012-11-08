@@ -8,7 +8,7 @@ See the [How Does it Work](https://github.com/lefnire/habitrpg/wiki/How-Does-it-
 
 ##Should this task be a Habit, Daily, or Todo?
 See [How Does it Work](https://github.com/lefnire/habitrpg/wiki/How-Does-it-Work%3F) on task type definitions, but think of it like this. 
- * Habits you track many times per day. Taking the stairs, eating candy, biting your nails, etc. They're sort of micro-tasks. They're also the dumping ground for 3rd-party tasks, created via API calls - for example, when you visit vice websites (Reddit, 9gag) while using the Chrome extension - that's updated as a habit.
+ * Habits you track many times per day. Taking the stairs, eating candy, biting your nails, etc. They're sort of micro-tasks. They're also the dumping ground for 3rd-party tasks, created via API calls - for example, when you visit vice websites (Reddit, 9gag) while using the [Chrome extension](https://chrome.google.com/webstore/detail/habitrpg/pidkmpibnnnhneohdgjclfdjpijggmjj) - that's updated as a habit.
  * Dailies are things you track once or twice a day. Exercising, 1h Reading, Anki Session, etc. They reset at the end of each day, and you want to make sure you do them each day.
  * Todos are things you'll do once and only once. *Call Mom*, *Send eBay Package*, *Pay Doctor Bill*, etc. Pretty straight forward. The confusion usually is between Habits & Dailies.
 
