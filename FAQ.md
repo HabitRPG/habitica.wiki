@@ -28,3 +28,9 @@ Some tasks are more valuable to you than others. Finishing your research paper, 
 Good! Your red tasks provide the most incentive. The worse you are at a task, the more valuable it becomes in Exp & GP, which will push you to focus on the harder tasks. However, if you *really* need a bail-out, you can "Re-Roll" from the item store, which resets all your tasks to a clean slate. You have to use your quarters, which will prevent you from re-rolling frequently.
 
 Again, try as hard as you can to avoid using re-roll. The point of red tasks is to push you to try harder.
+
+##Can I only authenticate with Facebook?
+Currently, yes. I'm working on implementing other authentication strategies like Twitter or username + password, but presently hitting technical difficulties ([which you can follow here](https://github.com/lefnire/habitrpg/issues/12)). Once other authentication strategies are available, however, I'd still recommend using Facebook authentication because "groups" functionality is on the horizon (competing with your friends).
+
+##I'm going on vacation, how can I disable my Dailies?
+Dailies have a "Repeat" field, which specifies which week days this item is due. When you on go vacation, just set each Daily's repeats such that they aren't due on any week days at all. [See this screenshot](https://www.evernote.com/shard/s17/sh/9b617cb8-fb24-42e0-999d-b89862f69118/57b45edfe81dac2ac7907b526244298d). As for Todos, they will still gain value but they won't hurt you.
