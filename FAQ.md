@@ -34,3 +34,6 @@ Dailies have a "Repeat" field, which specifies which week days this item is due.
 
 ##What algorithms are used?
 See [algorithms page](https://github.com/lefnire/habitrpg/wiki/Algorithms).
+
+##How can I get involved?
+Contribute to the GitHub repo and get a slice of the pie! See [Business Model](https://github.com/lefnire/habitrpg/wiki/Business-Model), and contact me if you're interested.
