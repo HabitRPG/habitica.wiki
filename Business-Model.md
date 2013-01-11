@@ -1,0 +1,6 @@
+Firstly, HabitRPG is being developed as an "open company", meaning if you contribute to the project you get a slice of the pie. See [GitHub Royalties](http://ocdevel.com/node/566) for the deets (note, it's currently  a very young work in progress). So this page should interest you if you are a developer, designer, legalist, writer, marketer, or any other specialist who can contribute.
+
+The business model used to be that Habit required using Tokens to buy a "Continue" (1 token = 1 quarter, think arcades). That made exactly $0, and didn't bode well with users. A better business model is currently being fleshed out [here](https://github.com/lefnire/habitrpg/issues/25), and the current model is as follows:
+
+ 1. White-label spin of HabitRPG for enterprises that want an intranet productivity tool for their teams. Team leaders would use it to help people be healthier, more productive, and more generally awesome people by enabling competition within the company. (To be developed. Will basically be a fork of the Groups feature).
+ 2. Digital "flare" items which can be purchased with tokens. Think tabards, pets, etc. There will be a huge amount to allow avatar customization; and because you'll be in parties, this will make your character stand out as unique.
