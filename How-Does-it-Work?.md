@@ -1,3 +1,5 @@
+Watch the [video tutorial here](http://www.youtube.com/watch?feature=player_detailpage&v=vjo1K8ZVVqk#t=178s).
+
 ##Acheive goals and level up
 As you accomplish goals, you level up. If you fail your goals, you lose hit points. Lose all your HP and you die.
 
