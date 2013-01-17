@@ -5,3 +5,6 @@ The business model used to be that Habit required using Tokens to buy a "Continu
  1. Digital items which can be purchased with tokens. Think tabards, pets, mounts - avatar "flair". There will be a huge amount to allow avatar customization; and because you'll be in parties, this will make your character stand out as unique. Unlike weapons/armor which are purchased with gold, you won't lose these items on death.
  3. Emergency items, such as full-heal potion and re-roll, in case you're "so cose to leveling!" and "so close to dying!" at the same time. These can be purchased with tokens as well. (If you're that 'on the verge' you'll probably cheat anyway, so this might be abandoned).
  2. (after the product is "v1") White-label spin of HabitRPG for enterprises that want an intranet productivity tool for their teams. Team leaders would use it to help people be healthier, more productive, and more generally awesome people by enabling competition within the company. (To be developed. Will basically be a fork of the Groups feature).
+
+##"Count me in!"
+So how do you contribute? If it's assets (code, design, legal, documentation) - then my recommendation is this. Find a Github issue that has a lot of discussion, and just *do* it. Clone the repo, add the feature or fix the bug, then send me a pull request.
