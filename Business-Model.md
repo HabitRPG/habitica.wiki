@@ -7,4 +7,4 @@ The business model used to be that Habit required using Tokens to buy a "Continu
  2. (after the product is "v1") White-label spin of HabitRPG for enterprises that want an intranet productivity tool for their teams. Team leaders would use it to help people be healthier, more productive, and more generally awesome people by enabling competition within the company. (To be developed. Will basically be a fork of the Groups feature).
 
 ##"Count me in!"
-So how do you contribute? If it's assets (code, design, legal, documentation) - then my recommendation is this. Find a Github issue that has a lot of discussion, and just *do* it. Clone the repo, add the feature or fix the bug, then send me a pull request.
+So how do you contribute? If it's assets (code, design, legal, documentation) - then my recommendation is this. Find a Github issue that has a lot of discussion, and just *do* it. Clone the repo, [set it up locally](https://github.com/lefnire/habitrpg/wiki/Running-Locally), add the feature or fix the bug, then send me a pull request.
