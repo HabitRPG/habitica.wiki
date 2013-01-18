@@ -38,7 +38,7 @@ See [algorithms page](https://github.com/lefnire/habitrpg/wiki/Algorithms).
 ##BrowserQuet Art
 We're currently using the pixel art from [Mozilla BrowserQuest](https://github.com/mozilla/BrowserQuest). Some have been opposed because they've played BQ themselves, and don't like design recycling, but here's my reasoning:
 
-It is licensed under CC-BY-SA 3.0 (so we can use it). Fortunately for us (but sadly for Mozilla), BQ is somewhat mothballed. That has two implications. First, only those in-the-know will recognize it - which is mostly developers & designers who have been keeping abreast HTML5's progress. Second, it's absolutely superb in design and nostalgia - it does an excellent job of bringing back SNES, and it would be a shame to see it go to waste. Also, it's free. 
+It is licensed under CC-BY-SA 3.0 (so we can use it). Fortunately for us (but sadly for Mozilla), BQ is somewhat mothballed. That has two implications. First, only those in-the-know will recognize it - which is mostly developers & designers who have been keeping abreast HTML5's progress. Second, it's absolutely superb in design and nostalgia - it does an excellent job of bringing back SNES, and it would be a shame to see it go to waste. Also, it's free, and will get pretty far before we need to start customizing.
 
 ##How can I get involved?
 Contribute to the GitHub repo and get a slice of the pie! See [Business Model](https://github.com/lefnire/habitrpg/wiki/Business-Model), and contact me if you're interested.
