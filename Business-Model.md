@@ -13,4 +13,4 @@ So how do you contribute? If it's assets (code, design, legal, documentation) - 
 You are desperately needed! [Critical bugs](https://github.com/lefnire/habitrpg/issues?labels=critical&page=1&state=open), please :) Take any from that list you think you can tackle. Once that list is cleared we'll moved to new & fun features.
 
 ##Pixel Artists
-Chime in on [this discussion](https://github.com/lefnire/habitrpg/issues/107) for getting involved as a pixel artist. 
+Chime in on [this discussion](https://github.com/lefnire/habitrpg/issues/107) for getting involved as a pixel artist. Also check out the "BrowserQuest" section of the [FAQ](https://github.com/lefnire/habitrpg/wiki/FAQ).
