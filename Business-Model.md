@@ -9,14 +9,14 @@ The business model used to be that Habit required using Tokens to buy a "Continu
 ##"Count me in!"
 So how do you contribute? If it's assets (code, design, legal, documentation) - then my recommendation is this. Find a Github issue that has a lot of discussion, and just *do* it. Clone the repo, [set it up locally](https://github.com/lefnire/habitrpg/wiki/Running-Locally), add the feature or fix the bug, then send me a pull request.
 
-##Developers
+###Developers
 You are desperately needed! [Critical bugs](https://github.com/lefnire/habitrpg/issues?labels=critical&page=1&state=open), please :) Take any from that list you think you can tackle. Once that list is cleared we'll moved to new & fun features.
 
-##Designers
+###Designers
 If you see improvements to be had in CSS, HTML, image/sprites -stuff - send me a pull request. 
 
-##Pixel Artists
+###Pixel Artists
 Chime in on [this discussion](https://github.com/lefnire/habitrpg/issues/107) for getting involved as a pixel artist. Also check out the "BrowserQuest" section of the [FAQ](https://github.com/lefnire/habitrpg/wiki/FAQ).
 
-##Legal
+###Legal & Writers
 Email me, I have tasks :)
