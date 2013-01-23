@@ -2,9 +2,9 @@ Firstly, HabitRPG is being developed as an "open company", meaning if you contri
 
 The business model used to be that Habit required using Tokens to buy a "Continue" (1 token = 1 quarter, think arcades). That made exactly $0, and didn't bode well with users. A better business model is currently being fleshed out [here](https://github.com/lefnire/habitrpg/issues/25), and the current model is as follows:
 
- 1. Digital items which can be purchased with tokens. Think tabards, pets, mounts - avatar "flair". There will be a huge amount to allow avatar customization; and because you'll be in parties, this will make your character stand out as unique. Unlike weapons/armor which are purchased with gold, you won't lose these items on death.
- 3. Emergency items, such as full-heal potion and re-roll, in case you're "so cose to leveling!" and "so close to dying!" at the same time. These can be purchased with tokens as well. (If you're that 'on the verge' you'll probably cheat anyway, so this might be abandoned).
- 2. (after the product is "v1") White-label spin of HabitRPG for enterprises that want an intranet productivity tool for their teams. Team leaders would use it to help people be healthier, more productive, and more generally awesome people by enabling competition within the company. (To be developed. Will basically be a fork of the Groups feature).
+ 1. Digital items which can be purchased with tokens. Tabards, pets, mounts - avatar "flair". There will be a huge amount to allow avatar customization; and because you'll be in parties, this will make your character stand out as unique. Unlike weapons/armor which are purchased with gold, you won't lose these items on death. Also, no items can modify stats - just add prettiness and interaction. We want free users to be on level playing field.
+ 3. Emergency items, such as a full-heal potion and re-roll, in case you're "so cose to leveling!" and "so close to dying!" at the same time. These can be purchased with tokens as well. (If you're that "on the verge" you'll probably cheat anyway, so this might be abandoned).
+ 2. (after the product is v1) White-label spin of HabitRPG for enterprises that want an intranet productivity tool for their teams. Team leaders would use it to help people be healthier, more productive, and more generally awesome people by enabling competition within the company. (To be developed. Will basically be a fork of the Groups feature).
 
 ##"Count me in!"
 So how do you contribute? If it's assets (code, design, legal, documentation) - then my recommendation is this. Find a Github issue that has a lot of discussion, and just *do* it. Clone the repo, [set it up locally](https://github.com/lefnire/habitrpg/wiki/Running-Locally), add the feature or fix the bug, then send me a pull request.
@@ -14,3 +14,6 @@ You are desperately needed! [Critical bugs](https://github.com/lefnire/habitrpg/
 
 ##Pixel Artists
 Chime in on [this discussion](https://github.com/lefnire/habitrpg/issues/107) for getting involved as a pixel artist. Also check out the "BrowserQuest" section of the [FAQ](https://github.com/lefnire/habitrpg/wiki/FAQ).
+
+##Legal
+Email me, I have tasks :)
