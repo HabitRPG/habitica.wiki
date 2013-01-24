@@ -7,7 +7,7 @@ There are many habit-tracking apps, but HabitRPG takes a different spin: treatin
 See the [About page](https://habitrpg.com/splash.html)
 
 ##Should this task be a Habit, Daily, or Todo?
-See [How Does it Work](https://github.com/lefnire/habitrpg/wiki/How-Does-it-Work%3F) on task type definitions, but think of it like this. 
+See [About](https://habitrpg.com/splash.html) on task type definitions, but think of it like this. 
  * Habits you track many times per day. Taking the stairs, eating candy, biting your nails, etc. They're sort of micro-tasks. They're also the dumping ground for 3rd-party tasks, created via API calls - for example, when you visit vice websites (Reddit, 9gag) while using the [Chrome extension](https://chrome.google.com/webstore/detail/habitrpg/pidkmpibnnnhneohdgjclfdjpijggmjj) - that's updated as a habit.
  * Dailies are things you track once or twice a day. Exercising, 1h Reading, Anki Session, etc. They reset at the end of each day, and must be completed each day. The confusion is usually between Dailies and Habits, and it usually goes like this: "Should I have a Daily called *1h Reading* (I want to read 1 hour each day), or a Habit called *1h Reading* that I up-score for every hour I read in a day?". My answer - Daily. If it's a decently difficult task that you want to become a good habit, make it a Daily - you're more likely to do it when it loses points at the end of each day than if it sits.
  * Todos are things you'll do once and only once. *Call Mom*, *Send eBay Package*, *Pay Doctor Bill*, etc. Pretty straight forward.
