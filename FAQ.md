@@ -4,7 +4,7 @@ Habit tracking is keeping tabs on all your habits to help you improve. It is to 
 There are many habit-tracking apps, but HabitRPG takes a different spin: treating your goals and habits like a Role Playing Game (RPG). If you've played RPGs growing up, this app will make sense to you; otherwise, it may be overwhelming at first. Be sure to follow the tutorial when you first load the website. If it's still not your cup of tea, checkout [Trackers vs Lifehackers](http://blog.beeminder.com/trackhack/) for alternatives.
 
 ##How does it work?
-See the [How Does it Work](https://github.com/lefnire/habitrpg/wiki/How-Does-it-Work%3F) page.
+See the [About page](https://habitrpg.com/splash.html)
 
 ##Should this task be a Habit, Daily, or Todo?
 See [How Does it Work](https://github.com/lefnire/habitrpg/wiki/How-Does-it-Work%3F) on task type definitions, but think of it like this. 
