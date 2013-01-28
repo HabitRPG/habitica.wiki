@@ -3,8 +3,8 @@ To run HabitRPG on your own:
 1. Install [Node.js](http://nodejs.org/) & [MongoDB](http://www.mongodb.org/)
 2. `git clone https://github.com/lefnire/habitrpg.git`
 3. `cd habitrpg && npm install`
-4. `NODE_DB_URI=mongodb://localhost/habitrpg node server.js`
-   Note the `NODE_DB_URI=mongodb://localhost/habitrpg` part - that sets an environment variable. You can either set those variables on the command line as above, or you can place them in your ~/.profile and simply run `node server.js`. There are many environment variables that HabitRPG uses, but which are only required depending on what you're trying to test (NODE_DB_URI is the only globally required variable). These include:
+4. `BASE_URL="http://localhost:3000" FACEBOOK_KEY=abc FACEBOOK_SECRET=abc  NODE_DB_URI=mongodb://localhost/habitrpg node server.js`
+   Note each `x=y` before `node server.js` set environment variables. You can either set those variables on the command line as above, or you can place them in your ~/.profile and simply run `node server.js`. There are many environment variables that HabitRPG uses, but which are only required depending on what you're trying to test. These include:
    * `BASE_URL` - the domain of your site, e.g. 'https://habitrpg.com'
    * `FACEBOOK_KEY`
    * `FACEBOOK_SECRET`
