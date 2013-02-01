@@ -3,10 +3,10 @@ HabitRPG has a simple API for up-scoring and down-scoring third party Habits: ``
 ## Example
 
 ###Basic
-```curl -X POST https://habitrpg.com/users/baa7c2f0-1497-11e2-892e-0800200c9a66/tasks/health/down```
+```curl -X POST -H "Content-Type:application/json" https://habitrpg.com/users/baa7c2f0-1497-11e2-892e-0800200c9a66/tasks/health/down```
 
 ###Detailed
-```curl -X POST https://habitrpg.com/users/baa7c2f0-1497-11e2-892e-0800200c9a66/tasks/mental/up 
+```curl -X POST POST -H "Content-Type:application/json" https://habitrpg.com/users/baa7c2f0-1497-11e2-892e-0800200c9a66/tasks/mental/up 
 --data "title=Anki&service=anki&icon=http://ankisrs.net/favicon.ico"```
 
 ## How it works
