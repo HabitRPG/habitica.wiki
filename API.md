@@ -17,7 +17,7 @@ https://habitrpg.com/v1/users/baa7c2f0-1497-11e2-892e-0800200c9a66/tasks/mental/
 Warning, the additional parameters aren't yet used, but are planned.
 ###My Pomodoro Script:
 ```shell
-do shell script "curl -X POST -H 'Content-Type:application/json' https://habitrpg.com/users/.../tasks/productivity/up -d '{\"apiToken\":\"...\"}"
+do shell script "curl -X POST -H 'Content-Type:application/json' https://habitrpg.com/users/.../tasks/productivity/up -d '{\\"apiToken\\":\\"...\\"}"
 ```
 
 ## How it works
