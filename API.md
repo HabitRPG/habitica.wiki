@@ -1,4 +1,4 @@
-HabitRPG has a simple API for up-scoring and down-scoring third party Habits: `POST /users/:userId/tasks/:taskId/:direction` (`apiToken` required). This API is currently used in the [Chrome extension](https://chrome.google.com/webstore/detail/habitrpg/pidkmpibnnnhneohdgjclfdjpijggmjj), and you can use it wherever (eg, see my Pomodoro setup below).
+HabitRPG has a simple API for up-scoring and down-scoring third party Habits: `POST /v1/users/:userId/tasks/:taskId/:direction` (`apiToken` required). This API is currently used in the [Chrome extension](https://chrome.google.com/webstore/detail/habitrpg/pidkmpibnnnhneohdgjclfdjpijggmjj), and you can use it wherever (eg, see my Pomodoro setup below).
 
 ## Example
 
@@ -17,12 +17,12 @@ https://habitrpg.com/v1/users/baa7c2f0-1497-11e2-892e-0800200c9a66/tasks/mental/
 Warning, the additional parameters aren't yet used, but are planned.
 ###My Pomodoro Script:
 ```shell
-do shell script "curl -X POST -H 'Content-Type:application/json' https://habitrpg.com/users/.../tasks/productivity/up -d '{\\"apiToken\\":\\"...\\"}"
+do shell script "curl -X POST -H 'Content-Type:application/json' https://habitrpg.com/v1/users/.../tasks/productivity/up -d '{\\"apiToken\\":\\"...\\"}"
 ```
 
 ## How it works
 
- * POST to the URL `/users/:userId/tasks/:taskId/:direction`
+ * POST to the URL `/v1/users/:userId/tasks/:taskId/:direction`
    * `:userId` is your user-id
    * `:direction` is 'up' or 'down'
    * `:taskId` is a unique identifier for a task, which you make up, consisting of lowercase letters. Try to make it something common, like 'productivity' or 'fitness' - because other services may piggy-back off *your* task. For example, the Chrome extension down-scores a `productivity` task when you visit vice websites (reddit, 9gag, etc). However, Pomodoro up-scores `productivity` when you complete a task. So the two services share a single task to score your overall productivity. If the task doesn't yet exist, it is created the first time you POST to this URL.
