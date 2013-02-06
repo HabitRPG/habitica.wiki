@@ -1,4 +1,4 @@
-HabitRPG has a simple API for up-scoring and down-scoring third party Habits: `POST /users/:userId/tasks/:taskId/:direction` (apiToken required). This API is currently used in the [Chrome extension](https://chrome.google.com/webstore/detail/habitrpg/pidkmpibnnnhneohdgjclfdjpijggmjj), and you can use it wherever (eg, see my Pomodoro setup below).
+HabitRPG has a simple API for up-scoring and down-scoring third party Habits: `POST /users/:userId/tasks/:taskId/:direction` (`apiToken` required). This API is currently used in the [Chrome extension](https://chrome.google.com/webstore/detail/habitrpg/pidkmpibnnnhneohdgjclfdjpijggmjj), and you can use it wherever (eg, see my Pomodoro setup below).
 
 ## Example
 
