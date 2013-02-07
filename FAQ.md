@@ -7,7 +7,7 @@ There are many habit-tracking apps, but HabitRPG takes a different spin: treatin
 See the [About page](https://habitrpg.com/splash.html)
 
 ##Browser Support
-Everything except IE. Derby doesn't currently support IE (see [this thread](https://github.com/codeparty/derby/issues/126)), though support is [eventually planned](https://github.com/codeparty/saddle). Use Chrome for best results.
+Everything except Internet Explorer. Derby doesn't currently support IE (see [this thread](https://github.com/codeparty/derby/issues/126)), though support is [eventually planned](https://github.com/codeparty/saddle). Use Chrome for best results.
 
 ##Should this task be a Habit, Daily, or Todo?
 See [About](https://habitrpg.com/splash.html) on task type definitions, but think of it like this. 
