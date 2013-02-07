@@ -6,6 +6,9 @@ There are many habit-tracking apps, but HabitRPG takes a different spin: treatin
 ##How does it work?
 See the [About page](https://habitrpg.com/splash.html)
 
+##Browser Support
+Everything except IE. Derby doesn't currently support IE (see [this thread](https://github.com/codeparty/derby/issues/126)), though support is [eventually planned](https://github.com/codeparty/saddle). Use Chrome for best results.
+
 ##Should this task be a Habit, Daily, or Todo?
 See [About](https://habitrpg.com/splash.html) on task type definitions, but think of it like this. 
  * Habits you track many times per day. Taking the stairs, eating candy, biting your nails, etc. They're sort of micro-tasks. They're also the dumping ground for 3rd-party tasks, created via API calls - for example, when you visit vice websites (Reddit, 9gag) while using the [Chrome extension](https://chrome.google.com/webstore/detail/habitrpg/pidkmpibnnnhneohdgjclfdjpijggmjj) - that's updated as a habit.
