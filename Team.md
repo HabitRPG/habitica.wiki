@@ -1,6 +1,7 @@
 ##Web Developers
  * [Tyler Renelle](/lefnire)
- * [Stan Lindsey](/SlappyBag)
+ * [Daniel Saewitz](/switz)
+ * [Stan Lindsey](/SlappyBag) (well, web development and just about everything else)
 
 ##Pix Artists
 ###Official
