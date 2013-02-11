@@ -10,6 +10,8 @@ The business model used to be that Habit required using Tokens to buy a "Continu
 ##"Count me in!"
 So how do you contribute? If it's assets (code, design, legal, documentation) - then my recommendation is this. Find a Github issue that has a lot of discussion, and just *do* it. Clone the repo, [set it up locally](https://github.com/lefnire/habitrpg/wiki/Running-Locally), add the feature or fix the bug, then send me a pull request.
 
+If you want to be part of the "official" team, [see this page](/lefnire/habitrpg/wiki/Team)
+
 ###Developers
 You are desperately needed! [Critical bugs](https://github.com/lefnire/habitrpg/issues?labels=critical&page=1&state=open), please :) Take any from that list you think you can tackle. Once that list is cleared we'll moved to new & fun features.
 
