@@ -21,6 +21,11 @@ The HabitRPG team has developed organically in a meritocratic fashion. The curre
 ###Up-n-Coming
  * Wes Pennock
 
+##Designers
+
+###Huge Helps
+ * [Zachary Kain](/zakkain)
+
 ##Marketing, Business
  * [Jeff Smith](/horusofoz)
  * [Hoo Kang](/hookang)
