@@ -1,4 +1,4 @@
-The HabitRPG team has developed organically in a meritocratic fashion. The current "official" members of [the team](/lefnire/habitrpg/wiki/Team) had a huge hand in managing the project or have many merged pull requests.  If you want to be part of the tema, Contribute to the repository, and if you're a big asset we'll likely adopt you :)
+The HabitRPG team has developed organically in a meritocratic fashion. The current "official" members of [the team](/lefnire/habitrpg/wiki/Team) had a huge hand in managing the project or have many merged pull requests.  If you want to be part of the team, contribute to the repository, and if you're a big asset we'll likely adopt you :)
 
 ##Web Developers
  * [Tyler Renelle](/lefnire)
