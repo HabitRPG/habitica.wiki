@@ -11,7 +11,7 @@
  * [Shaners](/Shaners)
 
 ##Mobile Developers
- * Looking for helpers!
+ * Looking for helpers! (PhoneGap & AngularJS)
  * [Tyler Renelle](/lefnire)
 ###Up-n-Coming
  * Wes Pennock
