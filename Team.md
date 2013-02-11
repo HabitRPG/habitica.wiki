@@ -12,9 +12,9 @@ We're not really hiring at this point, as we've already allocated the Kickstarte
 ###Official
  * [Alexander Hermans](/Pandoro)
 
-###Up-n-Coming
- * [Orangyfresh](/Orangyfresh)
+###Huge Helpers
  * [Shaners](/Shaners)
+ * [Orangyfresh](/Orangyfresh)
 
 ##Mobile Developers
  * Looking for helpers! (PhoneGap & AngularJS)
