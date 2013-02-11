@@ -13,7 +13,7 @@ So how do you contribute? If it's assets (code, design, legal, documentation) - 
 If you want to be part of the "official" team, [see this page](/lefnire/habitrpg/wiki/Team).
 
 ###Developers
-You are desperately needed! [Critical bugs](https://github.com/lefnire/habitrpg/issues?labels=critical&page=1&state=open), please :) Take any from that list you think you can tackle. Once that list is cleared we'll moved to new & fun features.
+You are desperately needed! [Critical bugs](https://github.com/lefnire/habitrpg/issues?labels=critical&page=1&state=open), please :) Take any from that list you think you can tackle. Once that list is cleared we'll moved to new & fun features. The project is written in [DerbyJS](http://derbyjs.com/) (Node.js, MongoDB, Socket.IO, and something akin to Angular). Read the [tutorial here](http://derbyjs.com/) to catch up on the deets, it's a quick-ish read.
 
 ###Designers
 If you see improvements to be had in CSS, HTML, image/sprites -stuff - send me a pull request. 
