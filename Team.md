@@ -21,7 +21,7 @@ We're not really hiring at this point, as we've already allocated the Kickstarte
  * [Tyler Renelle](/lefnire)
 
 ###Up-n-Coming
- * Wes Pennock
+ * [Wes Pennock](/Neohuman)
 
 ##Designers
 
