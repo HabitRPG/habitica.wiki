@@ -1,8 +1,8 @@
-#Web Developer
+##Web Developer
  * [Tyler Renelle](/lefnire)
  * [Stan Lindsey](/SlappyBag)
 
-#Pix Artists
+##Pix Artists
 ###Official
  * [Alexander Hermans](/Pandoro)
 
@@ -10,12 +10,12 @@
  * [Orangyfresh](/Orangyfresh)
  * [Shaners](/Shaners)
 
-#Mobile Developer
+##Mobile Developer
  * Looking for helpers!
  * [Tyler Renelle](/lefnire)
 ###Up-n-Coming
  * Wes Pennock
 
-#Marketing, Business
+##Marketing, Business
  * [Jeff Smith](/horusofoz)
  * [Hoo Kang](/hookang)
