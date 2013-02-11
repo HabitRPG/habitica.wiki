@@ -6,6 +6,7 @@ The HabitRPG team has developed organically in a meritocratic fashion. The curre
  * [Stan Lindsey](/SlappyBag) (well, web development and just about everything else)
 
 ##Pix Artists
+
 ###Official
  * [Alexander Hermans](/Pandoro)
 
@@ -16,6 +17,7 @@ The HabitRPG team has developed organically in a meritocratic fashion. The curre
 ##Mobile Developers
  * Looking for helpers! (PhoneGap & AngularJS)
  * [Tyler Renelle](/lefnire)
+
 ###Up-n-Coming
  * Wes Pennock
 
