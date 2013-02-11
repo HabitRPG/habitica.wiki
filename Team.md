@@ -1,4 +1,4 @@
-##Web Developer
+##Web Developers
  * [Tyler Renelle](/lefnire)
  * [Stan Lindsey](/SlappyBag)
 
@@ -10,7 +10,7 @@
  * [Orangyfresh](/Orangyfresh)
  * [Shaners](/Shaners)
 
-##Mobile Developer
+##Mobile Developers
  * Looking for helpers!
  * [Tyler Renelle](/lefnire)
 ###Up-n-Coming
