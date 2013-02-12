@@ -15,6 +15,9 @@ See [About](https://habitrpg.com/splash.html) on task type definitions, but thin
  * Dailies are things you track once or twice a day. Exercising, 1h Reading, Anki Session, etc. They reset at the end of each day, and must be completed each day. The confusion is usually between Dailies and Habits, and it usually goes like this: "Should I have a Daily called *1h Reading* (I want to read 1 hour each day), or a Habit called *1h Reading* that I up-score for every hour I read in a day?". My answer - Daily. If it's a decently difficult task that you want to become a good habit, make it a Daily - you're more likely to do it when it loses points at the end of each day than if it sits.
  * Todos are things you'll do once and only once. *Call Mom*, *Send eBay Package*, *Pay Doctor Bill*, etc. Pretty straight forward.
 
+##What are tokens?
+In the days of yore, arcade machines ran on tokens or quarters, and were known to gobble such nuggets with avaricious glee. HabitRPG has no wish to drain your pocket change, but those who use and appreciate it can support the project by turning real-world quarters into tokens, and using the tokens in turn to reroll your tasks, spruce up their character, and tame fearsome mounts to impress friend and foe alike!
+
 ##How do I reset?
 Many people have requested the ability to start completely from scratch. This is highly discouraged because you'll lose historical data, which is useful for graphing your progress over time. However, some people find it useful in the beginning after playing with the app for a while - once they've become accustomed to how things work, they want to start playing "for real". To do this, make sure you're logged in and click the profile drop-down in the top-right corner, then click "Reset".
 
