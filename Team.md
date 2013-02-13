@@ -16,7 +16,6 @@ We're not really hiring at this point, as we've already allocated the Kickstarte
  * [Shaners](/Shaners)
 
 ##Mobile Developers
- * Looking for helpers! (PhoneGap & AngularJS)
  * [Tyler Renelle](/lefnire)
 
 ###Up-n-Coming
