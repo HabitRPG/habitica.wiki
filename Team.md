@@ -25,7 +25,7 @@ We're not really hiring at this point, as we've already allocated the Kickstarte
 
 ##Designers
 
-###Huge Helper
+###Tearing It Up
  * [Zachary Kain](/zakkain)
 
 ##Marketing, Business
