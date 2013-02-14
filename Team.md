@@ -22,8 +22,6 @@ We're not really hiring at this point, as we've already allocated the Kickstarte
  * [Wes Pennock](/Neohuman)
 
 ##Designers
-
-###Tearing It Up
  * [Zachary Kain](/zakkain)
 
 ##Marketing, Business
