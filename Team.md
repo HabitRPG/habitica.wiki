@@ -5,7 +5,7 @@ We're not really hiring at this point, as we've already allocated the Kickstarte
 ##Web Developers
  * [Tyler Renelle](/lefnire)
  * [Daniel Saewitz](/switz)
- * [Stan Lindsey](/SlappyBag) (well, web development and just about everything else)
+ * [Stan Lindsey](/SlappyBag) (web dev and just about everything else)
 
 ##Pixel Artists
 
