@@ -7,7 +7,7 @@ We're not really hiring at this point, as we've already allocated the Kickstarte
  * [Daniel Saewitz](/switz)
  * [Stan Lindsey](/SlappyBag) (well, web development and just about everything else)
 
-##Pix Artists
+##Pixel Artists
 
 ###Official
  * [Alexander Hermans](/Pandoro)
