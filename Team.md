@@ -8,15 +8,12 @@ We're not really hiring at this point, as we've already allocated the Kickstarte
  * [Stan Lindsey](/SlappyBag) (web dev and just about everything else)
 
 ##Pixel Artists
-
-###Official
  * [Alexander Hermans](/Pandoro)
-
-###Tearing It Up
  * [Shaners](/Shaners)
 
 ##Mobile Developers
  * [Tyler Renelle](/lefnire)
+ * [Tomaz](/litenull)
 
 ###Up-n-Coming
  * [Wes Pennock](/Neohuman)
