@@ -13,5 +13,8 @@ To use, enter your HabitRPG User ID and API Token in the options page (User -> S
 
 ###Python Script
 
+###[PHP Script](https://github.com/ruddfawcett/HabitRPG-PHP-API)
+
+
 ##Suggest an Add-on / Extension
 [Email me](mailto:tylerrenelle@gmail.com) to have something listed here
