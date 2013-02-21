@@ -13,5 +13,6 @@ To run HabitRPG on your own:
    * `NODE_DB_URI` - the MongoDB database URL
    * `NODE_ENV` - either 'development', 'production', or 'test'
    * `SESSION_SECRET`
+   * `PORT` (needed if something else is running on port 3000)
 5. Open `http://localhost:3000` in your browser (not IE!)
    
