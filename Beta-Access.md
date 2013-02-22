@@ -1,3 +1,4 @@
+##Release Date
 The mobile apps are slated to be released in April / May 2013. We hope sooner than that, but that's our current estimate. For the Kickstarter beta access, here's how we'll handle that:
 
 ##Website
