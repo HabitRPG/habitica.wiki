@@ -6,6 +6,7 @@ We're not really hiring at this point, as we've already allocated the Kickstarte
  * [Tyler Renelle](/lefnire)
  * [Daniel Saewitz](/switz)
  * [Stan Lindsey](/SlappyBag) (web dev and just about everything else)
+ * [Tobias Leugger](/toebu)
 
 ##Pixel Artists
  * [Alexander Hermans](/Pandoro)
@@ -13,7 +14,7 @@ We're not really hiring at this point, as we've already allocated the Kickstarte
 
 ##Mobile Developers
  * [Tyler Renelle](/lefnire)
- * [Tomaz](/litenull)
+ * [Tomaž Korenika](/litenull)
 
 ###Up-n-Coming
  * [Wes Pennock](/Neohuman)
