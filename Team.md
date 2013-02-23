@@ -2,17 +2,17 @@ The HabitRPG team has developed organically in a meritocratic fashion. We're sti
 
 We're not really hiring at this point, as we've already allocated the Kickstarter towards some hourly paid pixel artists, sysadmin, and web developers, but if that changes we'll keep people in the loop. I still plan to adhere to the [royalties model](/lefnire/habitrpg/wiki/Business-Model) for anyone who has contributed, even if it's from my own portion of Habit's revenue.
 
-##Web Developers
+##Web
  * [Tyler Renelle](/lefnire)
  * [Daniel Saewitz](/switz)
- * [Stan Lindsey](/SlappyBag) (web dev and just about everything else)
+ * [Stan Lindsey](/SlappyBag)
  * [Tobias Leugger](/toebu)
 
 ##Pixel Artists
  * [Alexander Hermans](/Pandoro)
  * [Shaners](/Shaners)
 
-##Mobile Developers
+##Mobile
  * [Tyler Renelle](/lefnire)
  * [Tomaž Korenika](/litenull)
 
