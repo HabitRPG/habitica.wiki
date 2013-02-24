@@ -2,4 +2,4 @@ From time to time, you'll need to provide your User ID (to other players in the 
 
 ![User Dropdown](https://www.evernote.com/shard/s17/sh/2bfcd2d5-4407-4186-bf4e-517223d06757/a32c0cdbb6b3641c21324084bdf244df/res/fff44ff2-24f9-43a6-be18-121cd5841a6d/skitch.png?resizeSmall&width=832)
 ![User -> Settings](https://www.evernote.com/shard/s17/sh/a0091982-353a-4d33-803e-e4b6e0fb6a03/066d0ac3b0cd0556c8acfa0d3a9757c2/res/cfbdf784-2d25-4a53-97f2-17b68e3d16f4/skitch.png?resizeSmall&width=832)
-![User ID](https://www.evernote.com/shard/s17/sh/839cbd6a-fd5e-4b55-b0e5-f1740b291f6a/6f082d06d48c90ae6ec6240025df3fcf/res/36aad093-dff7-4b83-8011-318de8b672c4/skitch.png?resizeSmall&width=832)
+![User ID](https://www.evernote.com/shard/s17/sh/181b55a4-4b5c-44e7-944d-a47c3d4bb55e/167195368e75b5ee2701a8c389e433b8/res/9fd77b7a-904f-48d8-9426-27cf9211b56f/skitch.png?resizeSmall&width=832)
