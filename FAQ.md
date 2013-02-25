@@ -36,7 +36,7 @@ Good! Your red tasks provide the most incentive. The worse you are at a task, th
 Again, try as hard as you can to avoid using re-roll. The point of red tasks is to push you to try harder.
 
 ##I'm going on vacation, how can I disable my Dailies?
-Dailies have a "Repeat" field, which specifies which week days this item is due. When you on go vacation, just set each Daily's repeats such that they aren't due on any week days at all. [See this screenshot](https://www.evernote.com/shard/s17/sh/9b617cb8-fb24-42e0-999d-b89862f69118/57b45edfe81dac2ac7907b526244298d). As for Todos, they will still gain value but they won't hurt you.
+Dailies have a "Repeat" field, which specifies which week days this item is due. When you on go vacation, just set each Daily's repeats such that they aren't due on any week days at all. [See this screenshot](https://www.evernote.com/shard/s17/sh/e362a4ec-97aa-4c35-8a09-74dc5c16a0fe/a9e895c1f93f4398c56eedef0e58c6fe/res/a44859e5-726e-4e1f-817a-d4f37adbc6f9/skitch.png?resizeSmall&width=832). As for Todos, they will still gain value but they won't hurt you.
 
 ##What algorithms are used?
 See [algorithms page](https://github.com/lefnire/habitrpg/wiki/Algorithms).
