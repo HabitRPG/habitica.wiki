@@ -24,3 +24,7 @@ We're not really hiring at this point, as we've already allocated the Kickstarte
 ##Marketing, Business
  * [Jeff Smith](/horusofoz)
  * [Hoo Kang](/hookang)
+
+##Community Management
+ * [@wc8](/wc8)
+ * [Jeff Smith](/horusofoz)
