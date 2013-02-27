@@ -1,3 +1,5 @@
+Firstly, the website is live at https://habitrpg.com (turns out a lot of people didn't know that). The mobile app has only recently begun development, so nothing to download just yet.
+
 ##Release Date
 The mobile apps are slated to be released in April / May 2013. We hope sooner than that, but that's our current estimate. For the Kickstarter beta access, here's how we'll handle that:
 
