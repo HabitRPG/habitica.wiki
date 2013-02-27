@@ -11,6 +11,7 @@ We're not really hiring at this point, as we've already allocated the Kickstarte
 ##Pixel Artists
  * [Alexander Hermans](/Pandoro)
  * [Shaners](/Shaners)
+ * [@jjjjesse](/jjjjesse)
 
 ##Mobile
  * [Tomaž Korenika](/litenull)
