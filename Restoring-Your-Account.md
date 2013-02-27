@@ -1,4 +1,4 @@
-##Restoring Your Avatar (stats, items, etc.)
+##Restoring Your Avatar (stats, items, accidental death, etc)
 HabitRPG is quite Beta-quality at present, and many find they need to restore character attributes as a result. To do this, click `User -> Settings -> Restore`, enter your numbers, click "Save & Continue". This will be removed once Habit is more stable.
 
 ![User Dropdown](https://www.evernote.com/shard/s17/sh/b21975ff-0881-4181-a2d6-5e912738732f/391f6eeb828341285d02f410d3fb3362/res/116e9e08-98ab-4119-ae5b-f1f667fffc03/skitch.png?resizeSmall&width=832)
