@@ -13,7 +13,6 @@ We're not really hiring at this point, as we've already allocated the Kickstarte
  * [Shaners](/Shaners)
 
 ##Mobile
- * [Tyler Renelle](/lefnire)
  * [Tomaž Korenika](/litenull)
 
 ###Up-n-Coming
