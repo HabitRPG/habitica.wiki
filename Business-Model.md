@@ -24,5 +24,13 @@ If you see improvements to be had in CSS, HTML, image/sprites -stuff - send me a
 ###Pixel Artists
 Chime in on [this discussion](https://github.com/lefnire/habitrpg/issues/107) for getting involved as a pixel artist. Also check out the "BrowserQuest" section of the [FAQ](https://github.com/lefnire/habitrpg/wiki/FAQ).
 
-###Legal & Writers
-Email me, I have tasks :)
+###Writers
+Our original need was getting the word out to blog sites (eg Lifehacker). Now that we tipped our Kickstarter, we're going to put that on hold until we have major stability and monetization strategies. Then we'll do a second wind of guest-posting, in which case y'all will be direly needed!
+
+In the meantime, we could use:
+ * Updates to the [homepage](https://habitrpg.com/splash.html) copy (what's there is very placeholder).
+ * Tutorials
+ * Any thing else you can think of that's lacking re: copy / info in the ecosystem of HabitRPG (suggestions sorely needed!)
+
+###Legal
+Email me, I need you :)
