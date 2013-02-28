@@ -30,7 +30,7 @@ Our original need was getting the word out to blog sites (eg Lifehacker). Now th
 In the meantime, we could use:
  * Updates to the [homepage](https://habitrpg.com/splash.html) copy (what's there is very placeholder).
  * Tutorials
- * Any thing else you can think of that's lacking re: copy / info in the ecosystem of HabitRPG (suggestions sorely needed!)
+ * Anything else you can think of that's lacking re: copy / info in the ecosystem of HabitRPG (suggestions sorely needed!)
 
 ###Legal
 Email me, I need you :)
