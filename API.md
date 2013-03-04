@@ -17,7 +17,7 @@ curl -X POST --compressed -H "Content-Type:application/json" \
   https://habitrpg.com/api/v1/user/task
 ```
 
-You'll see it show up immediately in your browser!
+You'll see it show up in your browser immediately!
 
 ## GET
 * /api/v1/user - (get user status)
