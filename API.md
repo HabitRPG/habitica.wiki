@@ -1,3 +1,41 @@
+All API requests should be prefaced by `https://habitrpg.com`. Every authenticated request should include two headers. Your api key (`x-api-key`) and your user id (`x-api-user`).
+For example:
+```
+curl -X GET -H "Content-Type:application/json" -H 'x-api-user: uid' -H 'x-api-key: apiToken https://habitrpg.com/api/v1/user
+```
+
+## GET
+* /api/v1/user - (get user status)
+    * `x-api-user: uid`
+    * `x-api-key: api token`
+* /api/v1/user/tasks
+    * `x-api-user: uid`
+    * `x-api-key: api token`
+    * `type: habit | daily | todo | reward` (optional)
+* /api/v1/user/task/:id - (get task)
+    * `x-api-user: uid`
+    * `x-api-key: api token`
+
+## POST
+* /api/v1/user/task - (create new task)
+    * `x-api-user: uid`
+    * `x-api-key: api token`
+    * `type: habit | daily | todo | reward` (required)
+    * `title: title` (required)
+    * `text: text` (required)
+    * `value: value`
+    * `note: note`
+
+## PUT
+* /api/v1/user/task/:id - (update task)
+    * update title or text
+    * `x-api-user: uid`
+    * `x-api-key: api token`
+
+
+
+## Deprecated (use the new API above)
+
 HabitRPG has a simple API for up-scoring and down-scoring third party Habits: `POST /v1/users/:userId/tasks/:taskId/:direction` (`apiToken` required). This API is currently used in the [Chrome extension](https://chrome.google.com/webstore/detail/habitrpg/pidkmpibnnnhneohdgjclfdjpijggmjj), and you can use it wherever (eg, see my Pomodoro setup below).
 
 ## Example
