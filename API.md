@@ -23,7 +23,7 @@ Example response from above:
 ```
 {
     "text": "from the api!",
-    "type": "daily",
+    "type": "todo",
     "completed": false,
     "id": "7f4814d8-7a46-4eaa-a024-5f0b70178d05"
 }
