@@ -46,7 +46,8 @@ Example response from above:
     * `x-api-key: api token`
     * `type: habit | daily | todo | reward` (required)
     * `text: This is an example title` (required)
-    * `value: 1`
+    * `completed: false`
+    * `value: 0`
     * `note: This is just a simple note`
 
 ## PUT
