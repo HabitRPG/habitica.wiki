@@ -19,6 +19,15 @@ curl -X POST --compressed -H "Content-Type:application/json" \
 
 You'll see it show up in your browser immediately!
 
+Example response from above:
+```
+{
+    "text": "from the api!",
+    "type": "daily",
+    "completed": false,
+    "id": "7f4814d8-7a46-4eaa-a024-5f0b70178d05"
+}
+```
 ## GET
 * /api/v1/user - (get user status)
     * `x-api-user: uid`
