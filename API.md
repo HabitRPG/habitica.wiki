@@ -51,7 +51,7 @@ You'll see it show up immediately in your browser!
 
 ### Note, this is all subject to change. The API is not perfect, and should be used with caution. Please let us know if you have any issues.
 
-## Deprecated (use the new API above)
+## Deprecated
 
 HabitRPG has a simple API for up-scoring and down-scoring third party Habits: `POST /v1/users/:userId/tasks/:taskId/:direction` (`apiToken` required). This API is currently used in the [Chrome extension](https://chrome.google.com/webstore/detail/habitrpg/pidkmpibnnnhneohdgjclfdjpijggmjj), and you can use it wherever (eg, see my Pomodoro setup below).
 
