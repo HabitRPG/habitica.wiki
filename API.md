@@ -7,7 +7,7 @@ curl --compressed -H "Content-Type:application/json" \
   https://habitrpg.com/api/v1/user
 ```
 
-Keep in mind, everything in habitrpg is real-time. The API is no exception. Open up a browser at https://habitrpg.com – now execute the following curl command to create a new todo.
+Keep in mind, everything at habitrpg is in real-time. The API is no exception. Open up a browser at https://habitrpg.com – now execute the following curl command to create a new todo.
 
 ```
 curl -X POST --compressed -H "Content-Type:application/json" \
