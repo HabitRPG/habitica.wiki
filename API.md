@@ -2,10 +2,10 @@ All API requests should be prefaced by `https://habitrpg.com`. Every authenticat
 For example:
 ```
 curl --compressed \
--H "Content-Type:application/json" \
--H 'x-api-user: uid' \
--H 'x-api-key: apiToken' \
-https://habitrpg.com/api/v1/user
+  -H "Content-Type:application/json" \
+  -H 'x-api-user: uid' \
+  -H 'x-api-key: apiToken' \
+  https://habitrpg.com/api/v1/user
 ```
 
 ## GET
