@@ -52,7 +52,7 @@ Example response from above:
 
 ## PUT
 * /api/v1/user/task/:id - (update task)
-    * update title or text
+    * update text
     * `x-api-user: uid`
     * `x-api-key: api token`
 
