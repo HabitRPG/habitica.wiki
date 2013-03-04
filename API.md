@@ -36,7 +36,6 @@ You'll see it show up in your browser immediately!
     * `x-api-user: uid`
     * `x-api-key: api token`
     * `type: habit | daily | todo | reward` (required)
-    * `title: title` (required)
     * `text: text` (required)
     * `value: value`
     * `note: note`
