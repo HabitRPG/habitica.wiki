@@ -7,6 +7,18 @@ curl --compressed -H "Content-Type:application/json" \
   https://habitrpg.com/api/v1/user
 ```
 
+Keep in mind, everything in habitrpg is real-time. Open up a browser at https://habitrpg.com – now execute the following curl command to create a new todo.
+
+```
+curl -X POST --compressed -H "Content-Type:application/json" \
+  -H 'x-api-user: uid' \
+  -H 'x-api-key: apiToken' \
+  -d '{"text":"from the api!","type":"todo"}' \
+  https://habitrpg.com/api/v1/user/task
+```
+
+You'll see it show up immediately in your browser!
+
 ## GET
 * /api/v1/user - (get user status)
     * `x-api-user: uid`
