@@ -2,8 +2,8 @@ All API requests should be prefaced by `https://habitrpg.com`. Every authenticat
 For example:
 ```
 curl --compressed -H "Content-Type:application/json" \
-  -H 'x-api-user: uid' \
-  -H 'x-api-key: apiToken' \
+  -H 'x-api-user: {user id}' \
+  -H 'x-api-key: {api token}' \
   https://habitrpg.com/api/v1/user
 ```
 
@@ -11,8 +11,8 @@ Keep in mind, everything in habitrpg is real-time. Open up a browser at https://
 
 ```
 curl -X POST --compressed -H "Content-Type:application/json" \
-  -H 'x-api-user: uid' \
-  -H 'x-api-key: apiToken' \
+  -H 'x-api-user: {user id}' \
+  -H 'x-api-key: {api token}' \
   -d '{"text":"from the api!","type":"todo"}' \
   https://habitrpg.com/api/v1/user/task
 ```
