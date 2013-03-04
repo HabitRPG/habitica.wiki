@@ -36,9 +36,9 @@ You'll see it show up in your browser immediately!
     * `x-api-user: uid`
     * `x-api-key: api token`
     * `type: habit | daily | todo | reward` (required)
-    * `text: text` (required)
-    * `value: value`
-    * `note: note`
+    * `text: This is an example title` (required)
+    * `value: 1`
+    * `note: This is just a simple note`
 
 ## PUT
 * /api/v1/user/task/:id - (update task)
