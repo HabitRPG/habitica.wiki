@@ -1,7 +1,7 @@
 All API requests should be prefaced by `https://habitrpg.com`. Every authenticated request should include two headers. Your api key (`x-api-key`) and your user id (`x-api-user`).
 For example:
 ```
-curl -X GET -H "Content-Type:application/json" -H 'x-api-user: uid' -H 'x-api-key: apiToken' https://habitrpg.com/api/v1/user
+curl -X GET --compressed -H "Content-Type:application/json" -H 'x-api-user: uid' -H 'x-api-key: apiToken' https://habitrpg.com/api/v1/user
 ```
 
 ## GET
