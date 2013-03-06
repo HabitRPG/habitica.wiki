@@ -1,17 +1,16 @@
 ##Two API Types
-HabitRPG's API is meant for two different audiences: (1) extensions & scripts, and (2) full-fledged applications. Extensions / scripts can utilize Habit's up/down scoring for individual tasks. An example of this in action is the [Chrome Extension](https://chrome.google.com/webstore/detail/habitrpg/pidkmpibnnnhneohdgjclfdjpijggmjj?hl=en-US), which up-scores you for visiting productive websites, and down-scores you for visiting procrastination websites. Other examples currently in use are Pomodoro, Anki, and Github scripts - which up-score you for good behavior and downscore you for bad behavior. The second API consumer is for full-fledge applications, which need read / write access to the entire user document. An example of this would be an iPhone App or Desktop application.
+HabitRPG's API is meant for two different audiences: (1) extensions & scripts, and (2) full-fledged applications. Extensions & scripts can utilize Habit's up/down scoring for individual tasks. An example of this in action is the [Chrome Extension](https://chrome.google.com/webstore/detail/habitrpg/pidkmpibnnnhneohdgjclfdjpijggmjj?hl=en-US), which up-scores you for visiting productive websites, and down-scores you for visiting procrastination websites. Other examples currently in use are Pomodoro, Anki, and Github scripts - which up-score you for good behavior and downscore you for bad behavior - [see the list](https://github.com/lefnire/habitrpg/wiki/Add-ons-and-Extensions). The second API consumer is for full-fledge applications, which need read / write access to the entire user document. An example of this would be an iPhone App or Desktop application.
 
 ##Extensions / Scripts
-HabitRPG has a simple API for up-scoring and down-scoring third party Habits: `POST /v1/users/:userId/tasks/:taskId/:direction` (`apiToken` required). This API is currently used in the [Chrome extension](https://chrome.google.com/webstore/detail/habitrpg/pidkmpibnnnhneohdgjclfdjpijggmjj), and you can use it wherever (eg, see my Pomodoro setup below).
+HabitRPG has a simple API for up-scoring and down-scoring third party Habits: `POST /v1/users/:userId/tasks/:taskId/:direction` (`apiToken` required). 
 
-### Example
+####Basic Example
 
-####Basic
 `curl -X POST -H "Content-Type:application/json" -d '{"apiToken":"{TOKEN}"}' localhost:3000/v1/users/{UID}/tasks/productivity/up`
 
 Note, {UID} and {TOKEN} are obtained from the user -> settings dialog.
 
-####Detailed
+####Detailed Example
 ```shell
 curl -X POST POST \
 -H "Content-Type:application/json" \
@@ -19,12 +18,6 @@ https://habitrpg.com/v1/users/baa7c2f0-1497-11e2-892e-0800200c9a66/tasks/mental/
 -d '{"apiToken":"{TOKEN}", "title":"Anki", "service":"anki", "icon":"http://ankisrs.net/favicon.ico"}'
 ```
 Warning, the additional parameters aren't yet used, but are planned.
-####Eg, my pomodoro script:
-```shell
-do shell script "curl -X POST -H 'Content-Type:application/json' https://habitrpg.com/v1/users/.../tasks/productivity/up -d '{\\"apiToken\\":\\"...\\"}"
-```
-
-#### How it works
 
  * POST to the URL `/v1/users/:userId/tasks/:taskId/:direction`
    * `:userId` is your user-id
