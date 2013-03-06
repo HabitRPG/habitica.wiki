@@ -1,4 +1,4 @@
-##[Chrome Extension](https://chrome.google.com/webstore/detail/habitrpg/pidkmpibnnnhneohdgjclfdjpijggmjj)
+###[Chrome Extension](https://chrome.google.com/webstore/detail/habitrpg/pidkmpibnnnhneohdgjclfdjpijggmjj)
 Monitors your browsing habits to divvy points to your HabitRPG character.
 Think Stayfocusd for HabitRPG (http://habitrpg.com). 
 
@@ -6,7 +6,6 @@ Lose HP for lingering on bad websites, gain Exp and GP for hanging out on good w
 
 To use, enter your HabitRPG User ID and API Token in the options page (User -> Settings, see the screenshot). Hit me up with suggestions 
 
-##Script Tips
 ###Pomodoro
 I use Ugo Landini's Pomodoro, which allows start / stop custom scripts:
 ```shell
