@@ -68,7 +68,7 @@ Example response from above:
     "id": "7f4814d8-7a46-4eaa-a024-5f0b70178d05"
 }
 ```
-## GET
+### GET
 * /api/v1/user - (get user status)
     * `x-api-user: uid`
     * `x-api-key: api token`
@@ -80,7 +80,7 @@ Example response from above:
     * `x-api-user: uid`
     * `x-api-key: api token`
 
-## POST
+### POST
 * /api/v1/user/task - (create new task)
     * `x-api-user: uid`
     * `x-api-key: api token`
@@ -90,7 +90,7 @@ Example response from above:
     * `value: 0`
     * `note: This is just a simple note`
 
-## PUT
+### PUT
 * /api/v1/user/task/:id - (update task)
     * update text
     * `x-api-user: uid`
@@ -98,4 +98,4 @@ Example response from above:
 
 
 
-### Note, this is all subject to change. The API is not perfect, and should be used with caution. Please let us know if you have any issues.
+#### Note, this is all subject to change. The API is not perfect, and should be used with caution. Please let us know if you have any issues.
