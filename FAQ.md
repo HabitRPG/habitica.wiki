@@ -29,6 +29,8 @@ After you play for a while you unlock the Item Store from which you can buy heal
 
 ##How do I customize a task's value?
 Some tasks are more valuable to you than others. Finishing your research paper, for example, should be worth more points than flossing your teeth. Instead of customizing value upon task-creation, HabitRPG calculates a task's value automatically over time. The longer something sits without being completed (Dailies and Todos), the more valuable it becomes; and the more frequently you complete Dailies, the less valuable they become. Trust in the system's machine-learning of task-values.
+
+If you *absolutely* must customize a task's value, there's a "difficulty" setting under the Advanced section of task-editing.
   
 ##All my tasks are red, I'm dying too fast
 Good! Your red tasks provide the most incentive. The worse you are at a task, the more valuable it becomes in Exp & GP, which will push you to focus on the harder tasks. However, if you *really* need a bail-out, you can "Re-Roll" from the item store, which resets all your tasks to a clean slate. You have to use your quarters, which will prevent you from re-rolling frequently.
