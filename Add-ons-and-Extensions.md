@@ -13,7 +13,7 @@ I use Ugo Landini's Pomodoro, which allows start / stop custom scripts:
 do shell script "curl -X POST -H 'Content-Type:application/json' https://habitrpg.com/v1/users/.../tasks/productivity/up -d '{\\"apiToken\\":\\"...\\"}"
 ```
 
-###Anki
+###[Anki](https://github.com/Pherr/HabitRPG-Anki-Addon)
 
 ###Python Script
 
