@@ -8,6 +8,10 @@ To use, enter your HabitRPG User ID and API Token in the options page (User -> S
 
 ##Script Tips
 ###Pomodoro
+I use Ugo Landini's Pomodoro, which allows start / stop custom scripts:
+```shell
+do shell script "curl -X POST -H 'Content-Type:application/json' https://habitrpg.com/v1/users/.../tasks/productivity/up -d '{\\"apiToken\\":\\"...\\"}"
+```
 
 ###Anki
 
