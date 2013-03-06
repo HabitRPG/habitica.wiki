@@ -1,4 +1,4 @@
-###[Chrome Extension](https://chrome.google.com/webstore/detail/habitrpg/pidkmpibnnnhneohdgjclfdjpijggmjj)
+##[Chrome Extension](https://chrome.google.com/webstore/detail/habitrpg/pidkmpibnnnhneohdgjclfdjpijggmjj)
 Monitors your browsing habits to divvy points to your HabitRPG character.
 Think Stayfocusd for HabitRPG (http://habitrpg.com). 
 
@@ -6,21 +6,21 @@ Lose HP for lingering on bad websites, gain Exp and GP for hanging out on good w
 
 To use, enter your HabitRPG User ID and API Token in the options page (User -> Settings, see the screenshot). Hit me up with suggestions 
 
-###Pomodoro
+##Pomodoro
 I use Ugo Landini's Pomodoro, which allows start / stop custom scripts:
 ```shell
 do shell script "curl -X POST -H 'Content-Type:application/json' https://habitrpg.com/v1/users/.../tasks/productivity/up -d '{\\"apiToken\\":\\"...\\"}"
 ```
 
-###[Anki](https://github.com/Pherr/HabitRPG-Anki-Addon)
+##[Anki](https://github.com/Pherr/HabitRPG-Anki-Addon)
 A HabitRPG addon for Anki.
 
-###Python Script
+##Python Script
 
-###[PHP API](http://github.com/ruddfawcett/HabitRPG_PHP)
+##[PHP API](http://github.com/ruddfawcett/HabitRPG_PHP)
 A PHP class for the HabitRPG API. Will be expanded when more features become available in the API.
 
-###[habitrpg-ncurses](https://github.com/arscan/habitrpg-ncurses)
+##[habitrpg-ncurses](https://github.com/arscan/habitrpg-ncurses)
 node + ncurses interface for habitRPG.
 
 This is set up to meet my general task workflow and my preferences. Todo lists are simple enought that I feel like investing time into making something that works exactly how I want it to work is worthwhile. Plus I felt like learning ncurses. At this point, attempt to use at your own risk.
