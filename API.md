@@ -1,4 +1,4 @@
-##Two Consumer Types
+##Two API Types
 HabitRPG's API is meant for two different audiences: (1) extensions & scripts, and (2) full-fledged applications. Extensions / scripts can utilize Habit's up/down scoring for individual tasks. An example of this in action is the [Chrome Extension](https://chrome.google.com/webstore/detail/habitrpg/pidkmpibnnnhneohdgjclfdjpijggmjj?hl=en-US), which up-scores you for visiting productive websites, and down-scores you for visiting procrastination websites. Another are Pomodoro scripts, which up-score you for starting your timer and down-score you for canceling your timer early. The second API consumer is for full-fledge applications, which need read/write access to the entire user document. An example of this would be an iPhone App, or a desktop application.
 
 ##Extensions / Scripts
