@@ -7,3 +7,4 @@ To run HabitRPG on your own:
 5. `node server.js`   
 6. Open `http://localhost:3000` in your browser (not IE!)
    
+If you get the `EMFILE` error, see [this workaround](https://github.com/lefnire/habitrpg/issues/429#issuecomment-14631283)
