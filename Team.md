@@ -22,9 +22,6 @@ We're not really hiring at this point, as we've already allocated the Kickstarte
 ##Designers
  * [Zachary Kain](/zakkain)
 
-##Marketing, Business
- * [Jeff Smith](/horusofoz)
-
 ##Community Management
  * [@wc8](/wc8)
  * [Jeff Smith](/horusofoz)
