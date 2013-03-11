@@ -7,11 +7,11 @@ We're not really hiring at this point, as we've already allocated the Kickstarte
  * [Daniel Saewitz](/switz)
  * [Stan Lindsey](/SlappyBag)
  * [Tobias Leugger](/toebu)
+ * [Philip How](/MrConcept)
 
 ##Pixel Artists
  * [Alexander Hermans](/Pandoro)
  * [Shaners](/Shaners)
- * [@jjjjesse](/jjjjesse)
 
 ##Mobile
  * [Tomaž Korenika](/litenull)
@@ -24,7 +24,6 @@ We're not really hiring at this point, as we've already allocated the Kickstarte
 
 ##Marketing, Business
  * [Jeff Smith](/horusofoz)
- * [Hoo Kang](/hookang)
 
 ##Community Management
  * [@wc8](/wc8)
