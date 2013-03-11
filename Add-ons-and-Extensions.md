@@ -15,7 +15,7 @@ do shell script "curl -X POST -H 'Content-Type:application/json' https://habitrp
 ##[Anki](https://github.com/Pherr/HabitRPG-Anki-Addon)
 A HabitRPG addon for Anki.
 
-##[HabitRPG Mobile](https://github.com/lefnire/habitrpg-mobile)
+##[HabitRPG Mobile](https://github.com/HabitRPG/habitrpg-mobile)
 HabitRPG mobile application under development. Angular + PhoneGap
 
 ##[habitrpg-ncurses](https://github.com/arscan/habitrpg-ncurses)
