@@ -69,6 +69,8 @@ Example response from above:
     * `completed: false`
     * `value: 0`
     * `note: This is just a simple note`
+    * `up: true | false`   (optional, defaults to true)
+    * `down: true | false` (optional, defaults to true)
 
 ### PUT
 * /api/v1/user/task/:id - (update task)
