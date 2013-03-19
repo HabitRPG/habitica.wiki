@@ -55,6 +55,7 @@ Example response from above:
     * `x-api-user: uid`
     * `x-api-key: api token`
     * `type: habit | daily | todo | reward` (optional)
+    * Eg: `/api/v1/user/tasks?type=habit`
 * /api/v1/user/task/:id - (get task)
     * `x-api-user: uid`
     * `x-api-key: api token`
