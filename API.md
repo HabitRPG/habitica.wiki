@@ -46,6 +46,8 @@ Example response from above:
 }
 ```
 ### GET
+* /api/v1/status - Returns `{ "status": "up" }` if all is well.
+    * Requires no special options
 * /api/v1/user - (get user status)
     * `x-api-user: uid`
     * `x-api-key: api token`
