@@ -72,6 +72,14 @@ Example response from above:
     * `up: true | false`   (optional, defaults to true)
     * `down: true | false` (optional, defaults to true)
 
+* /api/v1/user/tasks/:task/:direction
+    * `x-api-user: uid`
+    * `x-api-key: api token`
+    * `:task` is the task ID.
+    * `:direction` is either `up` or `down`
+    * Note: Despite this being a POST, the request body should be empty.
+    * Note: This route will be shortly moved to `/api/v1/user/task/:task/:direction` (ie 'task' not 'tasks')
+
 ### PUT
 * /api/v1/user/task/:id - (update task)
     * update text
