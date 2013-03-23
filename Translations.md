@@ -1,4 +1,4 @@
-## Warning: Please don't translate anything yet. This guide is just for future reference. We need to lock down some things first.
+1. ## Warning: Please don't translate anything yet. This guide is just for future reference. We need to lock down some things first.
 
 Hello.
 
@@ -6,14 +6,14 @@ You're here because you want to translate something on HabitRPG.
 
 Here's how to help:
 
-1) Fork the repository to your github
-2) `git remote add upstream git@github.com:lefnire/habitrpg.git`
-3) Create a new `develop` branch: `git checkout -b develop`
-4) `git pull upstream develop`
-5) Create a new folder under `locales/` with the two letter language code that you plan to translate. For the purposes of this demo, I'll use `he` (hebrew).
-6) Copy the `locales/en/app.json` to your new `locales/he` folder. `cp locales/en/app.json locales/he/app.json`
-7) Now, go ahead and translate everything in `locales/he/app.json` – left of the colon (`:`) staying english, the right side being your language (hebrew).
-8) Edit `src/app/i18n.coffee` and add a pluralization for your language
+1. Fork the repository to your github
+2. `git remote add upstream git@github.com:lefnire/habitrpg.git`
+3. Create a new `develop` branch: `git checkout -b develop`
+4. `git pull upstream develop`
+5. Create a new folder under `locales/` with the two letter language code that you plan to translate. For the purposes of this demo, I'll use `he` (hebrew).
+6. Copy the `locales/en/app.json` to your new `locales/he` folder. `cp locales/en/app.json locales/he/app.json`
+7. Now, go ahead and translate everything in `locales/he/app.json` – left of the colon (`:`) staying english, the right side being your language (hebrew).
+8. Edit `src/app/i18n.coffee` and add a pluralization for your language
     i18n.plurals.add 'he', (n) -> n
-9) Edit `src/app/index.coffee` and look for the line `i18n.localize app`. Add your language (`he`) to the array at `availableLocales: ['en', 'he']`.
-10) That should be it for now. Please try to keep your translations up to date.
+9. Edit `src/app/index.coffee` and look for the line `i18n.localize app`. Add your language (`he`) to the array at `availableLocales: ['en', 'he']`.
+10. That should be it for now. Please try to keep your translations up to date.
