@@ -16,7 +16,7 @@ Here's how to help:
 8. Now, go ahead and translate everything in `locales/he/app.json` – left of the colon (`:`) staying english, the right side being your language (hebrew).
 9. Edit `src/app/i18n.coffee` and add a pluralization for your language
 
-```
+```coffeescript
 i18n.plurals.add 'he', (n) -> n
 ```
 
