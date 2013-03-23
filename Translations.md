@@ -6,7 +6,7 @@ You're here because you want to translate something on HabitRPG.
 
 Here's how to help:
 
-1. Fork the repository to your github
+1. Fork the repository to your github and clone it `git clone git@github.com:yourusername/habitrpg.git`
 2. `git remote add upstream git@github.com:lefnire/habitrpg.git`
 3. Create a new `develop` branch: `git checkout -b develop`
 4. `git pull upstream develop`
