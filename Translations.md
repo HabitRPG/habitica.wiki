@@ -15,7 +15,9 @@ Here's how to help:
 7. Copy the `locales/en/app.json` to your new `locales/he` folder. `cp locales/en/app.json locales/he/app.json`
 8. Now, go ahead and translate everything in `locales/he/app.json` – left of the colon (`:`) staying english, the right side being your language (hebrew).
 9. Edit `src/app/i18n.coffee` and add a pluralization for your language
+
     i18n.plurals.add 'he', (n) -> n
+
 10. Edit `src/app/index.coffee` and look for the line `i18n.localize app`. Add your language (`he`) to the array at `availableLocales: ['en', 'he']`.
 11. `git add .`
 12. `git commit -m "Hebrew Translations"
