@@ -22,8 +22,8 @@ i18n.plurals.add 'he', (n) -> n
 
 10. Edit `src/app/index.coffee` and look for the line `i18n.localize app`. Add your language (`he`) to the array at `availableLocales: ['en', 'he']`.
 11. `git add .`
-12. `git commit -m "Hebrew Translations"
-13. `git push origin translations
+12. `git commit -m "Hebrew Translations"`
+13. `git push origin translations`
 14. Send a pull request on github to `lefire:develop`
 
 That should be it for now. Please try to keep your translations up to date.
