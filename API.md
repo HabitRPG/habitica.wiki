@@ -81,11 +81,19 @@ Example response from above:
     * Note: This route will be shortly moved to `/api/v1/user/task/:task/:direction` (ie 'task' not 'tasks')
 
 ### PUT
+
+PUT updates a task. All JSON fields are optional, and existing task values will be used if no new values are supplied.
+
 * /api/v1/user/task/:id - (update task)
-    * update text
     * `x-api-user: uid`
     * `x-api-key: api token`
-
+    * `type: habit | daily | todo | reward`
+    * `text: This is an example title`
+    * `completed: false`
+    * `value: 0`
+    * `note: This is just a simple note`
+    * `up: true | false` 
+    * `down: true | false`
 
 
 #### Note, this is all subject to change. The API is not perfect, and should be used with caution. Please let us know if you have any issues.
