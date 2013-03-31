@@ -95,5 +95,18 @@ PUT updates a task. All JSON fields are optional, and existing task values will 
     * `up: true | false` 
     * `down: true | false`
 
+### DELETE
+* /api/v1/user/task/:id - (delete task)
+    * `x-api-user: uid`
+    * `x-api-key: api token`
+
+```bash
+curl -X DELETE --compressed -H "Content-Type:application/json" \
+  -H "x-api-user: {USER_ID}" \
+  -H "x-api-key: {API_TOKEN}" \
+  https://habitrpg.com/api/user/task/{TASK_ID}
+```
+
+Responds with `204 No Content`
 
 #### Note, this is all subject to change. The API is not perfect, and should be used with caution. Please let us know if you have any issues.
