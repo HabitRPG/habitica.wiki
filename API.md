@@ -66,9 +66,9 @@ Example response from above:
     * `x-api-key: api token`
     * `type: habit | daily | todo | reward` (required)
     * `text: This is an example title` (required)
-    * `completed: false`
-    * `value: 0`
-    * `note: This is just a simple note`
+    * `value: 0` (required or bad things will happen upon upping/downing)
+    * `notes: This is just a simple note` (optional)
+    * `completed: false` (optional, defaults to false)
     * `up: true | false`   (optional, defaults to true)
     * `down: true | false` (optional, defaults to true)
 
@@ -89,9 +89,9 @@ PUT updates a task. All JSON fields are optional, and existing task values will 
     * `x-api-key: api token`
     * `type: habit | daily | todo | reward`
     * `text: This is an example title`
-    * `completed: false`
     * `value: 0`
-    * `note: This is just a simple note`
+    * `notes: This is just a simple note`
+    * `completed: false`
     * `up: true | false` 
     * `down: true | false`
 
