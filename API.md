@@ -15,7 +15,7 @@ HabitRPG has a simple API for up-scoring and down-scoring third party Habits: `P
    *  `apiToken` (POST body) *required*
 
 ##Full API
-All API requests should be prefaced by `https://habitrpg.com`. Every authenticated request should include two headers. Your api key (`x-api-key`) and your user id (`x-api-user`). Do not include `{}` brackets in your header (`-H 'x-api-user: a94b6d9d-6b64-43ae-856c-2c3f211bd426'`)
+All API requests should be prefaced by `https://habitrpg.com`. Every authenticated request should include two headers. Your api key (`x-api-key`) and your user id (`x-api-user`). Do not include `{}` braces in your header (`-H 'x-api-user: a94b6d9d-6b64-43ae-856c-2c3f211bd426'`)
 For example:
 ```
 curl --compressed -H "Content-Type:application/json" \
