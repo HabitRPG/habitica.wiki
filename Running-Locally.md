@@ -8,3 +8,11 @@ To run HabitRPG on your own:
 6. Open `http://localhost:3000` in your browser (not IE!)
    
 If you get the `EMFILE` error, see [this workaround](https://github.com/lefnire/habitrpg/issues/429#issuecomment-14631283)
+
+On Windows 7:
+
+Do all of the above, but make sure to run MongoDB before step 5.
+
+[Instructions for installing and running MongoDB on Windows](http://docs.mongodb.org/manual/tutorial/install-mongodb-on-windows/)
+
+[Instructions for running MongoDB as a Windows Service](http://docs.mongodb.org/manual/tutorial/install-mongodb-on-windows/#mongodb-as-a-windows-service)
