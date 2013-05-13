@@ -1,4 +1,4 @@
-## Warning: Please don't translate anything yet. This guide is just for future reference. We need to lock down some things first.
+*This is still a work in progress*
 
 Hello.
 
