@@ -24,6 +24,6 @@ i18n.plurals.add 'he', (n) -> n
 11. `git add .`
 12. `git commit -m "Hebrew Translations"`
 13. `git push origin translations`
-14. Send a pull request on github to `lefire:develop`
+14. Send a pull request on github to `lefire:translations`
 
 That should be it for now. Please try to keep your translations up to date.
