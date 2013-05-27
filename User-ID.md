@@ -1,5 +1,3 @@
-From time to time, you'll need to provide your User ID (to other players in the party system, to the developer for account fixes / alterations, etc). This is *not* your username or email address, it's your GUID (Globally Unique Identifier) that looks something like `2F1E4FC0-81FD-11DA-9156-00036A0F876A`. You can access this on https://habitrpg.com (not Github) by clicking User -> Settings:
+From time to time, you'll need to provide your User ID (to other players in the party system, to the developer for account fixes / alterations, etc). This is *not* your username or email address, it's your "UUID" that looks something like `2F1E4FC0-81FD-11DA-9156-00036A0F876A`. You can access this on https://habitrpg.com (not Github) by clicking Options > Settings:
 
-![User Dropdown](https://www.evernote.com/shard/s17/sh/188b08be-d414-4bc6-b8c1-316729b7481e/82218bce878c756d91e65252ad3aa419/res/93419145-89f2-4292-bd25-318cd604ed93/skitch.png?resizeSmall&width=832)
-![User -> Settings](https://www.evernote.com/shard/s17/sh/bf93f6fa-cffa-4495-8294-518ec498eb97/8c66968fc2b562ad3738299fb82de587/res/65e0ef6c-a28a-415c-bb92-ff8f91373e74/skitch.png?resizeSmall&width=832)
-![User ID](https://www.evernote.com/shard/s17/sh/93a68b0c-6ec7-4f37-8353-fb1d94b9593e/b905f0c259a722fefcbeef5b2139f789/res/5d5ac9f5-5542-4fec-8148-57ac227f5b21/skitch.png?resizeSmall&width=832)
+![API Settings](https://www.evernote.com/shard/s17/sh/e7bb5311-8de1-4a49-b6f6-aeeb71c07b1a/3d1e3a5aacfbbb31029cac902b30e976/res/69f657c1-649b-4fba-b94b-26e9479b7ea3/skitch.png)
