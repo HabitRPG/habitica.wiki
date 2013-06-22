@@ -68,8 +68,8 @@ Use this action to delete task. `taskObj` **must** have `type` and `id` properti
 
 To sort task list.
 
-To be used with `a.splice(to,0,a.splice(from,1)[0])`
-`taskObj` **must** have `type` and `id` properties defined.
+`from` is an index of element moved before it was moved.
+`to` is a new index of the element. 
 
 ####Generic set method
 `{op:'set',path:'', value:''}`
