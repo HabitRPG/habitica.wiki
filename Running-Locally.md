@@ -1,4 +1,4 @@
-Note: If you're installing the upgrade branch (`challenges-and-0.5`), follow [these instructions](https://www.youtube.com/watch?v=yBVaopw89b8).
+Note: If you're installing the upgrade branch (`challenges-and-0.5`), follow [these instructions](https://www.youtube.com/watch?v=MJjo6m_sIqE).
 
 To run HabitRPG on your own:
 
