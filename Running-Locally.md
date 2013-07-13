@@ -1,3 +1,5 @@
+Note: If you're installing the upgrade branch (`challenges-and-0.5`), follow [these instructions](https://www.youtube.com/watch?v=yBVaopw89b8).
+
 To run HabitRPG on your own:
 
 1. Install [Node.js](http://nodejs.org/) (use 0.8.x. – 0.10.x doesn't work) & [MongoDB](http://www.mongodb.org/)
