@@ -7,7 +7,11 @@ To run HabitRPG on your own:
 3. `cd habitrpg && npm install`
 4. `cp config.json.example config.json` (you may chose to edit config.json with your own values, but you should get by with the defaults)
 5. `node server.js`   
-6. Open `http://localhost:3000` in your browser (not IE!)
+6. Open `http://localhost:3000` in your browser (doesn't work in IE)
+
+Possible issues: 
+* Make sure `mongod` is running (try `mongo habitrpg` and make sure you get a console).
+* Make sure you're on MongoDB 2.x (1.x [seems to give people issues](https://github.com/lefnire/habitrpg/issues/631#issuecomment-21840764))
    
 If you get the `EMFILE` error, see [this workaround](https://github.com/lefnire/habitrpg/issues/429#issuecomment-14631283)
 
