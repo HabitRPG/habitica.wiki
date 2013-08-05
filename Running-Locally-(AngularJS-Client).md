@@ -10,5 +10,5 @@ Or, expressed in commands on the command line:
 
 1. `git clone --branch angular_rewrite git://github.com/lefnire/habitrpg habitrpg-angular`
 1. `npm install`
-1. `bower install`
+1. `bower install` (if you don't have `bower`, do `npm install -g bower` — might need `sudo`)
 1. `node server.js`
