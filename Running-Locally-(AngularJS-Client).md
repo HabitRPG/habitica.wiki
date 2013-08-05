@@ -13,4 +13,4 @@ Or, expressed in commands on the command line:
 1. `bower install`
 1. `mv components app/`
 1. `mv habitrpg-shared app/` (might not be necessary, if no `./habitrpg-shared` then skip)
-1. `grunt server`
+1. `node server.js`
