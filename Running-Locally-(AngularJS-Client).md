@@ -2,6 +2,7 @@
 
 The general steps are:
 
+1. Set up and run the [server](https://github.com/lefnire/habitrpg/wiki/Running-Locally-%28Server%29)
 1. Clone the repo
 1. Install all dependencies
 1. Run the client
