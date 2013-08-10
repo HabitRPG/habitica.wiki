@@ -13,3 +13,4 @@ Or, expressed in commands on the command line:
 1. `npm install`
 1. `bower install` (if you don't have `bower`, do `npm install -g bower` — might need `sudo`)
 1. `node server.js`
+1. Open http://localhost:3003 in your browser.
