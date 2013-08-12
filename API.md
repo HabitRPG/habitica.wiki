@@ -7,6 +7,8 @@ HabitRPG has a simple API for up-scoring and down-scoring third party Habits: `P
 ####Example
 
 `curl -X POST -H "x-api-key: YOUR_API_TOKEN" -H "x-api-user: YOUR_USER_ID" https://beta.habitrpg.com/api/v1/user/task/productivity/up`
+ 
+Note: You may need to add `--compressed -H "Content-Type:application/json"` to your curl if you get errors.
 
  * POST to the URL `/api/v1/user/task/:taskId/:direction`
    * `:direction` is 'up' or 'down'
