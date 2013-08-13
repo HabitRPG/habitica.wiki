@@ -1,6 +1,5 @@
 #Note this API will no longer be used, see [API v1](https://github.com/lefnire/habitrpg/wiki/API) instead
 
-##API v2
 Key difference from old API is that you can't edit objects.
 Instead you can change object properties (only if they are strings or numbers!).
 
