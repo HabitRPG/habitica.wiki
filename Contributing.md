@@ -10,11 +10,18 @@ Jump into any of [these threads](https://github.com/lefnire/habitrpg/issues?dire
  * Write guest posts for other blogs, help get the word out!
  * Get involved with the [Tutorials & Documentation](https://trello.com/c/D7FDXjKd/222-documentation)
 
-###Coders
-*cracks knuckles* Ok, here we go.
+###Coders (Web & Mobile)
+You are desperately needed! 
 
-###Web Developers
-You are desperately needed! [Critical bugs](https://github.com/lefnire/habitrpg/issues?labels=critical&page=1&state=open), please :) Take any from that list you think you can tackle. Once that list is cleared we'll moved to new & fun features, triaged in the [Trello board](https://trello.com/board/habitrpg/50e5d3684fe3a7266b0036d6). The project is written in [DerbyJS](http://derbyjs.com/) (Node.js, MongoDB, Socket.IO, and something akin to Angular). Read the [tutorial here](http://derbyjs.com/) to catch up on the deets, it's a quick-ish read.
-
-###Mobile Developers
 If you have mobile chops (we're using PhoneGap and AngularJS), clone our [repository](https://github.com/lefnire/habitrpg-mobile) and take a stab at any unassigned features you think you could tackle in the [Trello board](https://trello.com/board/habitrpg-mobile/50e5d628145345b82d00b1c5). Tomaz [@litenull](/litenull) has been single-handing our mobile app development, so jump into the #habitrpg IRC channel (freenode.net) and ping him with "Hey, anything I can help out with?". 
+
+A bit of background (it's complicated). We originally released on DerbyJS. Long story short it didn't work out, and now we're migrating to AngularJS. All three codebases are a bit of a mess at present, "construction zones" so to speak.
+
+* Orphan files: we originally had a dozen hands in the cookie jar creating views, controllers, and styles - a bunch which aren't currently used / are experimental. Also a lot of controllers duplicate the habitrpg-shared/helpers code, the latter should be preferred, the former deleted. The orphan files can also be deleted once they're definitely determined as "not in use" - (it's Git after all, so we're safe). Sorry for the state of things. 
+* I was tasked recently to gut as much images, styles, spritesheets, etc as possible from the website and move it into habitrpg-shared so it can be used in mobile. Looks like I definitely missed zzz, feel free to remove that from web (`angular_rewrite` branch) and move into habitrpg-shared (`rewrite` branch, as you've found). Though it looks like you came up with a preferred class for zzz on mobile? that's fine too - we can definitely duplicate functionality / design if they're different on the platforms. I'm sure I missed others too - port as necessary.
+* Along those lines, we'll eventually want to port shared Angular Directives & Services also (eg, the userServices.js file is the same in both locations)
+* `angular_rewrite` branch is finally starting to clean up. Basically, I have the /archive directory with all the old Derby code, and the /views directory containing both old Derby views (*.html) and converted new Angular views (*.jade). As  I port things, I delete the original *.coffee / *.html. Once all those files are deleted, we'll be officially "ported". This is my excuse of a code roadmap at present, *.coffee & *.html files that aren't yet deleted :) Now that things are a bit cleaner, if you'd prefer to jump into web hit me up - though it sounds like you've gotten your feet wet now with mobile :)
+* API - I'm adding API routes only to `angular_rewrite` branch at present. One route is `PUT /api/v1/user {'path1.to.set':value, 'path.two.etc':value}`. So to set resting, we'll use `PUT /api/v1/user {'flags.rest':true}`. This PUT route is kinda catch-all for routes that don't have a proper path. So the real solution here is to develop a `POST /api/v1/user/rest?resting=true` or something like that, I'll implement that soon and ping you. Also side note, I'll eventually migrate the `rest` bool from `flags.rest` to `preferences.resting` since preferences is a public attr, and flags is private (but we want to see when our party members are resting). Another day.
+* If you want to use the live API for testing, point it to habitrpg.herokuapp.com for this week. API is developing fast there, and I hope to push a release this sunday
+
+Once that's all done, we'll move on to adding new features, listed on the [Trello board](https://trello.com/board/habitrpg/50e5d3684fe3a7266b0036d6), and any [Critical bugs](https://github.com/lefnire/habitrpg/issues?labels=critical&page=1&state=open)
