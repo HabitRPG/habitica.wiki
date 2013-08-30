@@ -10,15 +10,15 @@ Jump into any of [these threads](https://github.com/lefnire/habitrpg/issues?dire
  * Write guest posts for other blogs, help get the word out!
  * Get involved with the [Tutorials & Documentation](https://trello.com/c/D7FDXjKd/222-documentation)
 
-###Coders (Web & Mobile)
+##Coders (Web & Mobile)
 You are desperately needed! A bit of background (it's complicated). We originally released on DerbyJS. Long story short it didn't work out, and now we're migrating to AngularJS.
 
 There are three repositories:
 
-* Mobile
-* Website
+* [Mobile](https://github.com/habitrpg/habitrpg-mobile)
+* [Website](https://github.com/lefnire/habitrpg/)
   Two branches (which I'll discuss in a bit), but `angular_rewrite` is the one you're interested in
-* HabitRPG Shared
+* [habitrpg-shared](github.com/habitrpg/habitrpg-shared)
   Shared library of sprites, css, algorithms, etc. 
 
 Website has two components: server and client. Server is built on Express & Mongoose, client is AngularJS & communicates with the server over REST. Mobile is effectively a clone of the website's client piece, wrapped in PhoneGap. This is great since we can share code between the two repositories.
