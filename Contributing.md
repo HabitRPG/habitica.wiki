@@ -15,18 +15,24 @@ You are desperately needed! Let's first discuss our technologies so you can deci
 
 ![HabitRPG Architecture](https://dl.dropboxusercontent.com/u/3869142/HabitRPG%20Architecture.png)
 
-There are three repositories: [website](https://github.com/lefnire/habitrpg/), [mobile](https://github.com/habitrpg/habitrpg-mobile), & [habitrpg-shared](github.com/habitrpg/habitrpg-shared). Our technology stack is:
+There are three repositories: [website](https://github.com/lefnire/habitrpg/), [mobile](https://github.com/habitrpg/habitrpg-mobile), & [habitrpg-shared](github.com/habitrpg/habitrpg-shared).
 
-###habitrpg-shared
-Shared library of character sprites, css, algorithms, helper functions, etc - both mobile & web (and both server & client on web) use this library.
+###[habitrpg-shared](github.com/habitrpg/habitrpg-shared)
+Shared library of character sprites, css, algorithms, helper functions, etc - both mobile & web (and both server & client on web) use this library. If there are any logic errors (custom day start not kicking in, wrong timezone when new-day is calculated, drops not random, etc) it's going to be here. This library needs a lot of help, so if you're a left-brainer (all sorts of algorithms in here), jump in here! Also, we could really use some unit tests...
 
-###Mobile
-We've made a lot of technology mistakes, but one *very* good decision we made was Angular + PhoneGap. This has allowed us to literally copy & paste giant portions of code between web & mobile, making maintenance and developer transferring a breeze.
+###[Mobile](https://github.com/habitrpg/habitrpg-mobile)
+One of the best decisions we made was launching the app on AngularJS + PhoneGap. This has allowed us to literally copy & paste giant portions of code between web & mobile, making maintenance and developer transferring a breeze. That's right, the mobile app uses the exact same front-end stack of the website.
 
-* AngularJS
-* PhoneGap
+While PhoneGap has saved us a lot of effort, the major issues here are (1) us not using all the css tricks we can to optimize performance, (2) mobile-only javascript bugs (like ghost clicks & the sort). If you're mobile-web savvy, please jump into this project wherever you can:
+
+* Issues: https://github.com/habitrpg/habitrpg-mobile/issues 
+* Features: https://trello.com/b/mXK3Eavg/habitrpg-mobile
+
+Also, before jumping in read [this note](https://github.com/HabitRPG/habitrpg-mobile/issues/107#issuecomment-23524406) on some of the orphan files, habitrpg-shared integration, etc.
 
 ###Website
+This is the tough bit, website is in a pretty dirty state right now. We originally launched on DerbyJS (which didn't work out, long story short) and we're in mid-transfer to AngularJS. If you can cope with a messy codebase, here's the scoop. First, tech stack:
+
 * Server
   * ExpressJS (NodeJS)
   * MongooseJS (MongoDB)
@@ -35,20 +41,17 @@ We've made a lot of technology mistakes, but one *very* good decision we made wa
   * Jade
   * Stylus
 
-A bit of background (it's complicated). We originally released on DerbyJS. Long story short it didn't work out, and now we're migrating to AngularJS. `angular_rewrite` branch is the one you're interested in.
+Now, you'll want to check out the [angular_rewrite](https://github.com/lefnire/habitrpg/tree/angular_rewrite) branch. Follow the `README.md` instructions in there for getting the server running. What we're doing is converting all the old *code* files in `/archive/derby_controllers` to the new Angular controller code in `/assets/js`, side-by-side with converting old `/views/*.html` to the new `/views/*.jade`. As you convert things over, delete the original so we know it's ported.
 
 ![html->jade port](https://www.evernote.com/shard/s17/sh/a919d36d-f7c4-40b7-9ab7-e467f7e7071f/60cdb432b5a8ce8c6c7c5b9cca9b8525)
 
 ![coffee->js](https://www.evernote.com/shard/s17/sh/85ba9156-7e51-4a11-9cd8-77297cf4111f/777e60e690f9dc3867a5a42c1e8da29d)
 
-* Orphan files: we originally had a dozen hands in the cookie jar creating views, controllers, and styles - a bunch which aren't currently used / are experimental. Also a lot of controllers duplicate the habitrpg-shared/helpers code, the latter should be preferred, the former deleted. The orphan files can also be deleted once they're definitely determined as "not in use" - (it's Git after all, so we're safe). Sorry for the state of things. 
-* I was tasked recently to gut as much images, styles, spritesheets, etc as possible from the website and move it into habitrpg-shared so it can be used in mobile. Looks like I definitely missed zzz, feel free to remove that from web (`angular_rewrite` branch) and move into habitrpg-shared (`rewrite` branch, as you've found). Though it looks like you came up with a preferred class for zzz on mobile? that's fine too - we can definitely duplicate functionality / design if they're different on the platforms. I'm sure I missed others too - port as necessary.
-* Along those lines, we'll eventually want to port shared Angular Directives & Services also (eg, the userServices.js file is the same in both locations)
-* `angular_rewrite` branch is finally starting to clean up. Basically, I have the /archive directory with all the old Derby code, and the /views directory containing both old Derby views (*.html) and converted new Angular views (*.jade). As  I port things, I delete the original *.coffee / *.html. Once all those files are deleted, we'll be officially "ported". This is my excuse of a code roadmap at present, *.coffee & *.html files that aren't yet deleted :) Now that things are a bit cleaner, if you'd prefer to jump into web hit me up - though it sounds like you've gotten your feet wet now with mobile :)
-* API - I'm adding API routes only to `angular_rewrite` branch at present. One route is `PUT /api/v1/user {'path1.to.set':value, 'path.two.etc':value}`. So to set resting, we'll use `PUT /api/v1/user {'flags.rest':true}`. This PUT route is kinda catch-all for routes that don't have a proper path. So the real solution here is to develop a `POST /api/v1/user/rest?resting=true` or something like that, I'll implement that soon and ping you. Also side note, I'll eventually migrate the `rest` bool from `flags.rest` to `preferences.resting` since preferences is a public attr, and flags is private (but we want to see when our party members are resting). Another day.
-* If you want to use the live API for testing, point it to habitrpg.herokuapp.com for this week. API is developing fast there, and I hope to push a release this sunday
+A side-note on technology: we're moving from CoffeeScript to JavaScript because CS is a bigger barrier-to-entry for Habit as an open-source project. I personally love CoffeeScript, but it's prevented quite a few developers from joining. As far as Jade goes, we need a server templating language without `{{}}` binding syntax (aka, Handlebars & Mustache) since they're incompatible with Angular. We could have gone with EJS - let me know if you think Jade will cause a barrier.
 
-Once that's all done, we'll move on to adding new features, listed on the [Trello board](https://trello.com/board/habitrpg/50e5d3684fe3a7266b0036d6), and any [Critical bugs](https://github.com/lefnire/habitrpg/issues?labels=critical&page=1&state=open)
+Let's tackle porting features bit-by-bit, self-assign tickets at https://github.com/lefnire/habitrpg/issues?direction=desc&labels=rewrite&page=1&sort=updated&state=open. I'm going to be working on Groups (Guilds, Party, Tavern) - but Pets & Inventory is wide open (and pretty complex!).
+
+As each feature gets ported to Angular, it's likely we'll need to create an API route to handle the data. For example, if you decide to port the Pets feature, you'll probably need `POST /api/v1/user/choose-pet` or something (which doesn't yet exist). I'll add more information here when I can, but see `/src/controllers` & `/src/routes/` for some samples on API routes.
 
 TODO
 * Github boards
