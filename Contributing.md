@@ -43,9 +43,9 @@ This is the tough bit, website is in a pretty dirty state right now. We original
 
 Now, you'll want to check out the [angular_rewrite](https://github.com/lefnire/habitrpg/tree/angular_rewrite) branch. Follow the `README.md` instructions in there for getting the server running. What we're doing is converting all the old *code* files in `/archive/derby_controllers` to the new Angular controller code in `/assets/js`, side-by-side with converting old `/views/*.html` to the new `/views/*.jade`. As you convert things over, delete the original so we know it's ported.
 
-![html->jade port](https://www.evernote.com/shard/s17/sh/a919d36d-f7c4-40b7-9ab7-e467f7e7071f/60cdb432b5a8ce8c6c7c5b9cca9b8525)
+![html->jade port](https://dl.dropboxusercontent.com/u/3869142/html-file-conversion.png)
 
-![coffee->js](https://www.evernote.com/shard/s17/sh/85ba9156-7e51-4a11-9cd8-77297cf4111f/777e60e690f9dc3867a5a42c1e8da29d)
+![coffee->js](https://dl.dropboxusercontent.com/u/3869142/coffeescript-file-conversion.png)
 
 A side-note on technology: we're moving from CoffeeScript to JavaScript because CS is a bigger barrier-to-entry for Habit as an open-source project. I personally love CoffeeScript, but it's prevented quite a few developers from joining. As far as Jade goes, we need a server templating language without `{{}}` binding syntax (aka, Handlebars & Mustache) since they're incompatible with Angular. We could have gone with EJS - let me know if you think Jade will cause a barrier.
 
