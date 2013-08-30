@@ -11,11 +11,20 @@ Jump into any of [these threads](https://github.com/lefnire/habitrpg/issues?dire
  * Get involved with the [Tutorials & Documentation](https://trello.com/c/D7FDXjKd/222-documentation)
 
 ###Coders (Web & Mobile)
-You are desperately needed! 
+You are desperately needed! A bit of background (it's complicated). We originally released on DerbyJS. Long story short it didn't work out, and now we're migrating to AngularJS.
 
-If you have mobile chops (we're using PhoneGap and AngularJS), clone our [repository](https://github.com/lefnire/habitrpg-mobile) and take a stab at any unassigned features you think you could tackle in the [Trello board](https://trello.com/board/habitrpg-mobile/50e5d628145345b82d00b1c5). Tomaz [@litenull](/litenull) has been single-handing our mobile app development, so jump into the #habitrpg IRC channel (freenode.net) and ping him with "Hey, anything I can help out with?". 
+There are three repositories:
 
-A bit of background (it's complicated). We originally released on DerbyJS. Long story short it didn't work out, and now we're migrating to AngularJS. All three codebases are a bit of a mess at present, "construction zones" so to speak.
+* Mobile
+* Website
+  Two branches (which I'll discuss in a bit), but `angular_rewrite` is the one you're interested in
+* HabitRPG Shared
+  Shared library of sprites, css, algorithms, etc. 
+
+Website has two components: server and client. Server is built on Express & Mongoose, client is AngularJS & communicates with the server over REST. Mobile is effectively a clone of the website's client piece, wrapped in PhoneGap. This is great since we can share code between the two repositories.
+
+![HabitRPG Architecture](https://dl.dropboxusercontent.com/u/3869142/HabitRPG%20Architecture.png)
+
 
 * Orphan files: we originally had a dozen hands in the cookie jar creating views, controllers, and styles - a bunch which aren't currently used / are experimental. Also a lot of controllers duplicate the habitrpg-shared/helpers code, the latter should be preferred, the former deleted. The orphan files can also be deleted once they're definitely determined as "not in use" - (it's Git after all, so we're safe). Sorry for the state of things. 
 * I was tasked recently to gut as much images, styles, spritesheets, etc as possible from the website and move it into habitrpg-shared so it can be used in mobile. Looks like I definitely missed zzz, feel free to remove that from web (`angular_rewrite` branch) and move into habitrpg-shared (`rewrite` branch, as you've found). Though it looks like you came up with a preferred class for zzz on mobile? that's fine too - we can definitely duplicate functionality / design if they're different on the platforms. I'm sure I missed others too - port as necessary.
@@ -25,3 +34,8 @@ A bit of background (it's complicated). We originally released on DerbyJS. Long 
 * If you want to use the live API for testing, point it to habitrpg.herokuapp.com for this week. API is developing fast there, and I hope to push a release this sunday
 
 Once that's all done, we'll move on to adding new features, listed on the [Trello board](https://trello.com/board/habitrpg/50e5d3684fe3a7266b0036d6), and any [Critical bugs](https://github.com/lefnire/habitrpg/issues?labels=critical&page=1&state=open)
+
+TODO
+* Github boards
+* Trello boards
+* Main developers
