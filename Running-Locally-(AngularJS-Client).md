@@ -1,1 +1,0 @@
-see https://github.com/lefnire/habitrpg/blob/angular_rewrite/README.md
