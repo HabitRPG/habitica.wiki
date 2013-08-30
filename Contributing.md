@@ -1,4 +1,4 @@
-So how do you contribute? If it's assets (code, design, legal, documentation) - then my recommendation is this. Find a Github issue that has a lot of discussion, and just *do* it. Clone the repo, [set it up locally](https://github.com/lefnire/habitrpg/wiki/Running-Locally), add the feature or fix the bug, then send me a pull request.
+If it's assets (code, design, legal, documentation) - then my recommendation is this. Find a Github issue that has a lot of discussion, and just *do* it. Clone the repo, [set it up locally](https://github.com/lefnire/habitrpg/wiki/Running-Locally), add the feature or fix the bug, then send me a pull request.
 
 If you want to be part of the "official" team, [see this page](https://habitrpg.com/static/team).
 
