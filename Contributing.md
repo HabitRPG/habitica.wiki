@@ -53,7 +53,6 @@ Let's tackle porting features bit-by-bit, self-assign tickets at https://github.
 
 As each feature gets ported to Angular, it's likely we'll need to create an API route to handle the data. For example, if you decide to port the Pets feature, you'll probably need `POST /api/v1/user/choose-pet` or something (which doesn't yet exist). I'll add more information here when I can, but see `/src/controllers` & `/src/routes/` for some samples on API routes.
 
-TODO
-* Github boards
-* Trello boards
-* Main developers
+Once the rewrite is complete, we'll move on to these:
+* [Issues](https://github.com/lefnire/habitrpg/issues/)
+* [Features](https://trello.com/b/EpoYEYod/habitrpg)
