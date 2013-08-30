@@ -11,20 +11,31 @@ Jump into any of [these threads](https://github.com/lefnire/habitrpg/issues?dire
  * Get involved with the [Tutorials & Documentation](https://trello.com/c/D7FDXjKd/222-documentation)
 
 ##Coders (Web & Mobile)
-You are desperately needed! A bit of background (it's complicated). We originally released on DerbyJS. Long story short it didn't work out, and now we're migrating to AngularJS.
-
-There are three repositories:
-
-* [Mobile](https://github.com/habitrpg/habitrpg-mobile)
-* [Website](https://github.com/lefnire/habitrpg/)
-  Two branches (which I'll discuss in a bit), but `angular_rewrite` is the one you're interested in
-* [habitrpg-shared](github.com/habitrpg/habitrpg-shared)
-  Shared library of sprites, css, algorithms, etc. 
-
-Website has two components: server and client. Server is built on Express & Mongoose, client is AngularJS & communicates with the server over REST. Mobile is effectively a clone of the website's client piece, wrapped in PhoneGap. This is great since we can share code between the two repositories.
+You are desperately needed! Let's first discuss our technologies so you can decide which repository you want to get involved with.
 
 ![HabitRPG Architecture](https://dl.dropboxusercontent.com/u/3869142/HabitRPG%20Architecture.png)
 
+There are three repositories: [website](https://github.com/lefnire/habitrpg/), [mobile](https://github.com/habitrpg/habitrpg-mobile), & [habitrpg-shared](github.com/habitrpg/habitrpg-shared). Our technology stack is:
+
+###habitrpg-shared
+Shared library of character sprites, css, algorithms, helper functions, etc - both mobile & web (and both server & client on web) use this library.
+
+###Mobile
+We've made a lot of technology mistakes, but one *very* good decision we made was Angular + PhoneGap. This has allowed us to literally copy & paste giant portions of code between web & mobile, making maintenance and developer transferring a breeze.
+
+* AngularJS
+* PhoneGap
+
+###Website
+* Server
+  * ExpressJS (NodeJS)
+  * MongooseJS (MongoDB)
+* Client
+  * AngularJS
+  * Jade
+  * Stylus
+
+A bit of background (it's complicated). We originally released on DerbyJS. Long story short it didn't work out, and now we're migrating to AngularJS. `angular_rewrite` branch is the one you're interested in
 
 * Orphan files: we originally had a dozen hands in the cookie jar creating views, controllers, and styles - a bunch which aren't currently used / are experimental. Also a lot of controllers duplicate the habitrpg-shared/helpers code, the latter should be preferred, the former deleted. The orphan files can also be deleted once they're definitely determined as "not in use" - (it's Git after all, so we're safe). Sorry for the state of things. 
 * I was tasked recently to gut as much images, styles, spritesheets, etc as possible from the website and move it into habitrpg-shared so it can be used in mobile. Looks like I definitely missed zzz, feel free to remove that from web (`angular_rewrite` branch) and move into habitrpg-shared (`rewrite` branch, as you've found). Though it looks like you came up with a preferred class for zzz on mobile? that's fine too - we can definitely duplicate functionality / design if they're different on the platforms. I'm sure I missed others too - port as necessary.
