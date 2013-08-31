@@ -1,5 +1,7 @@
 As an open source project, Habit is nothing without its contributors! If you're a designer, pixel artist, writer, coder, legal specialist - anything - please jump in where you feel comfortable contributing. **Be bold!** Here are some starter tips for the various fields.
 
+Also, join us in IRC: #habitrpg freenode.irc.net
+
 ##Designers
 **Hold off for now, we'll re-vamp this writeup after the [rewrite](http://habitrpg.tumblr.com/post/59104876969/website-issues-what-were-doing) release**
 
