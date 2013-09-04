@@ -51,7 +51,7 @@ Now, you'll want to check out the [angular_rewrite](https://github.com/lefnire/h
 
 A side-note on technology: we're moving from CoffeeScript to JavaScript because CS is a bigger barrier-to-entry for Habit as an open-source project. I personally love CoffeeScript, but it's prevented quite a few developers from joining. As far as Jade goes, we need a server templating language without `{{}}` binding syntax (aka, Handlebars & Mustache) since they're incompatible with Angular. We could have gone with EJS - let me know if you think Jade will cause a barrier.
 
-Let's tackle porting features bit-by-bit, self-assign tickets at https://github.com/lefnire/habitrpg/issues?direction=desc&labels=rewrite&page=1&sort=updated&state=open. I'm going to be working on Groups (Guilds, Party, Tavern) - but Pets & Inventory is wide open (and pretty complex!).
+Let's tackle porting features bit-by-bit, self-assign tickets at https://github.com/lefnire/habitrpg/issues?direction=desc&labels=rewrite&page=1&sort=updated&state=open. Right now the most of the major features have been ported (we still need Market), but most of the minor bits (party modals, drop / streak-bonus notifications, Facebook login, etc) haven't been ported. The best bet is to take a peak at the those issues to get a feel, then run the app locally and start playing around - then just tackle whatever issues you see and feel comfy tackling.
 
 As each feature gets ported to Angular, it's likely we'll need to create an API route to handle the data. For example, if you decide to port the Pets feature, you'll probably need `POST /api/v1/user/choose-pet` or something (which doesn't yet exist). I'll add more information here when I can, but see `/src/controllers` & `/src/routes/` for some samples on API routes.
 
