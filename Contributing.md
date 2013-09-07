@@ -43,7 +43,7 @@ We originally launched on DerbyJS (which didn't work out, long story short) and 
   * Jade
   * Stylus
 
-Now, you'll want to check out the [angular_rewrite](https://github.com/lefnire/habitrpg/tree/angular_rewrite) branch. Follow the `README.md` instructions in there for getting the server running. What we're doing is converting all the old *code* files in `/archive/derby_controllers` to the new Angular controller code in `/assets/js`, side-by-side with converting old `/views/*.html` to the new `/views/*.jade`. As you convert things over, delete the original so we know it's ported.
+Now, you'll want to check out the [develop](https://github.com/lefnire/habitrpg/tree/develop) branch. Follow the `README.md` instructions in there for getting the server running. What we're doing is converting all the old *code* files in `/archive/derby_controllers` to the new Angular controller code in `/assets/js`, side-by-side with converting old `/views/*.html` to the new `/views/*.jade`. As you convert things over, delete the original so we know it's ported.
 
 ![html->jade port](https://dl.dropboxusercontent.com/u/3869142/html-file-conversion.png)
 
