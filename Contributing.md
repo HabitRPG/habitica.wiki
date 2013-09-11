@@ -34,6 +34,15 @@ While PhoneGap has saved us a lot of effort, the major issues here are (1) us no
 Also, before jumping in read [this note](https://github.com/HabitRPG/habitrpg-mobile/issues/107#issuecomment-23524406) on some of the orphan files, habitrpg-shared integration, etc.
 
 ###[Website](https://github.com/lefnire/habitrpg)
+
+About technology in a bit, but first:
+* "I wanna start small" - hit [the issue queue](https://github.com/lefnire/habitrpg/issues), take something that looks simple enough (probably the `priority - minor` & `priority - medium` tickets)
+* "I'm ready to dive in, and I want to help where I'm most needed"
+  - `priority - critical` and `priority - important` on [the issue queue](https://github.com/lefnire/habitrpg/issues)
+  - Unit tests & Karma tests! Oh please oh please oh please!
+  - We love you. And we need you.
+* "Eff that, I want to *build* things!" - [Trello feature queue](https://trello.com/board/habitrpg/50e5d3684fe3a7266b0036d6)
+
 We originally launched on DerbyJS (which didn't work out, long story short) and we're in mid-transfer to AngularJS - and need your help! If you can cope with a messy codebase, here's the scoop. First, tech stack:
 
 * Server
