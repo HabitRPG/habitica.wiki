@@ -21,7 +21,7 @@ You are desperately needed! Let's first discuss our technologies so you can deci
 There are three repositories: [website](https://github.com/lefnire/habitrpg/), [mobile](https://github.com/habitrpg/habitrpg-mobile), & [habitrpg-shared](github.com/habitrpg/habitrpg-shared).
 
 ###[habitrpg-shared](github.com/habitrpg/habitrpg-shared)
-Shared library of character sprites, css, algorithms, helper functions, etc - both mobile & web (and both server & client on web) use this library. If there are any logic errors (custom day start not kicking in, wrong timezone when new-day is calculated, drops not random, etc) it's going to be here. This library needs a lot of help, so if you're a left-brainer (all sorts of algorithms in here), jump in here! Also, we could really use some unit tests...
+Shared library of character sprites, css, algorithms, helper functions, etc - both mobile & web (and both server & client on web) use this library. If there are any logic errors (custom day start not kicking in, wrong timezone when new-day is calculated, drops not random, etc) it's going to be here. This library needs a lot of help, so if you're a left-brainer (all sorts of algorithms in here), jump in here! Also, we could **really** use some unit tests!
 
 ###[Mobile](https://github.com/habitrpg/habitrpg-mobile)
 One of the best decisions we made was launching the app on AngularJS + PhoneGap. This has allowed us to literally copy & paste giant portions of code between web & mobile, making maintenance and developer transferring a breeze. That's right, the mobile app uses the exact same front-end stack of the website.
@@ -44,7 +44,7 @@ We originally launched on DerbyJS (which didn't work out, long story short) and 
   * Jade
   * Stylus
 
-Now, you'll want to check out the [develop](https://github.com/lefnire/habitrpg/tree/develop) branch. Follow the `README.md` instructions in there for getting the server running. What we're doing is converting all the old *code* files in `/archive/derby_controllers` to the new Angular controller code in `/public/js`, side-by-side with converting old `/views/*.html` to the new `/views/*.jade`. As you convert things over, delete the original so we know it's ported.
+Check out the [develop](https://github.com/lefnire/habitrpg/tree/develop) branch. Follow the `README.md` instructions in there for getting the server running. What we're doing is converting all the old *code* files in `/archive/derby_controllers` to the new Angular controller code in `/public/js`, side-by-side with converting old `/views/*.html` to the new `/views/*.jade`. As you convert things over, delete the original so we know it's ported. You can tell something hasn't been ported in controller code if it's still using `x-bind=""` instead of `ng-click=""`. 
 
 ![html->jade port](https://dl.dropboxusercontent.com/u/3869142/html-file-conversion.png)
 
@@ -52,9 +52,7 @@ Now, you'll want to check out the [develop](https://github.com/lefnire/habitrpg/
 
 A side-note on technology: we're moving from CoffeeScript to JavaScript because CS is a bigger barrier-to-entry for Habit as an open-source project. I personally love CoffeeScript, but it's prevented quite a few developers from joining. As far as Jade goes, we need a server templating language without `{{}}` binding syntax (aka, Handlebars & Mustache) since they're incompatible with Angular. We could have gone with EJS - let me know if you think Jade will cause a barrier.
 
-Let's tackle porting features bit-by-bit, self-assign tickets at https://github.com/lefnire/habitrpg/issues?milestone=2&state=open. Right now the most of the major features have been ported, but most of the minor bits (drop / streak-bonus notifications, profile & group editing, graphs & charts, etc) haven't been ported. The best bet is to take a peak at the those issues to get a feel, then run the app locally and start playing around - then just tackle whatever issues you see and feel comfy tackling.
-
-As each feature gets ported to Angular, it's likely we'll need to create an API route to handle the data. For example, if you decide to port the Pets feature, you'll probably need `POST /api/v1/user/choose-pet` or something (which doesn't yet exist). I'll add more information here when I can, but see `/src/controllers` & `/src/routes/` for some samples on API routes.
+Let's tackle porting features bit-by-bit, [self-assign tickets at here](https://github.com/lefnire/habitrpg/issues?milestone=3&state=open). Right now the most of the major features have been ported, but most of the minor bits (drop / streak-bonus notifications, graphs & charts, etc) haven't been ported. The best bet is to take a peak at the those issues to get a feel, then run the app locally and start playing around - then just tackle whatever issues you see and feel comfy tackling.
 
 30m Video Tutorial on jumping in, if you're a video learner: https://www.youtube.com/watch?v=pI0W39E33bI
 
