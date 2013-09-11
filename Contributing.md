@@ -3,13 +3,14 @@ As an open source project, Habit is nothing without its contributors! If you're 
 Also, join us in IRC: #habitrpg freenode.net
 
 ##Designers
-**Hold off for now, we'll re-vamp this writeup after the [rewrite](http://habitrpg.tumblr.com/post/59104876969/website-issues-what-were-doing) release**
+Habitica tells legend of the Hero [Zakkain](https://github.com/zakkain), who completely rebranded our original 100%-Bootstrap look-and-feel, and gave us a beautiful aesthetic to call our own. Champion as he is, he's now questing in far off realms. If you see any design issues that could use improvement, please do jump in - it's a void that needs filling (we don't have any designers). Most importantly we could really use CSS optimizations help on mobile, if mobile web is something you're comfortable with (read below).
 
 ##Pixel Artists
-Jump into any of [these threads](https://github.com/lefnire/habitrpg/issues?direction=desc&labels=pixel-art&page=1&sort=updated&state=open)
+Jump into any of [these threads](https://github.com/lefnire/habitrpg/issues?direction=desc&labels=pixel-art&page=1&sort=updated&state=open). It's a whole vibrant community of artists such as yourself, waiting for you to join the fray!
 
 ##Writers
- * Write guest posts for other blogs, help get the word out!
+Things we need help with:
+ * Write guest posts for other blogs, help get the word out. Heck, even Facebook & Twitter updates. This is Habit's current bread-and-butter. I'll periodically see a surge in traffic, and GA-source it to a fan's blog post - y'all don't know how grateful this makes me :)
  * Get involved with the [Tutorials & Documentation](https://trello.com/c/D7FDXjKd/222-documentation)
 
 ##Coders (Web & Mobile)
