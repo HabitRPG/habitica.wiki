@@ -3,7 +3,9 @@ As an open source project, Habit is nothing without its contributors! If you're 
 Also, join us in IRC: #habitrpg freenode.net
 
 ##Designers
-Habitica tells legend of the Hero [Zakkain](https://github.com/zakkain), who completely rebranded our original 100%-Bootstrap look-and-feel, and gave us a beautiful aesthetic to call our own. Champion as he is, he's now questing in far off realms. If you see any design issues that could use improvement, please do jump in - it's a void that needs filling (we don't have any designers). Most importantly we could really use CSS optimizations help on mobile, if mobile web is something you're comfortable with (read below).
+Habitica tells legend of the Hero [Zakkain](https://github.com/zakkain), who completely rebranded our original 100%-Bootstrap look-and-feel, and gave us a beautiful aesthetic to call our own. Champion as he is, he's now questing in far off realms. If you see any design issues that could use improvement, please do jump in - it's a void that needs filling (we don't have any designers). Most importantly we could really use CSS optimizations help on mobile, if mobile web is something you're comfortable with.
+
+The best bet is to jump into the web, mobile, or shared repos as you see fit. Ping us with questions (the main characters that hang around these days are @paglias, @lefnire, @Shaners, and @meaganoff) or just change something that irks you and submit a pull request. Read below for some of the repository details.
 
 ##Pixel Artists
 Jump into any of [these threads](https://github.com/lefnire/habitrpg/issues?direction=desc&labels=pixel-art&page=1&sort=updated&state=open). It's a whole vibrant community of artists such as yourself, waiting for you to join the fray!
