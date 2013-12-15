@@ -1,1 +1,0 @@
-Moved to http://habitrpg.wikia.com/wiki/Contributing_to_HabitRPG#Website
