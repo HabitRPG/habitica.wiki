@@ -1,15 +1,3 @@
-##Restoring Your Avatar (stats, items, accidental death, etc)
-HabitRPG is quite Beta-quality at present, and many find they need to restore character attributes as a result. To do this, click `User -> Settings -> Restore`, enter your numbers, click "Save & Continue". This will be removed once Habit is more stable.
-
-![User Dropdown](https://www.evernote.com/shard/s17/sh/b21975ff-0881-4181-a2d6-5e912738732f/391f6eeb828341285d02f410d3fb3362/res/116e9e08-98ab-4119-ae5b-f1f667fffc03/skitch.png?resizeSmall&width=832)
-![User Settings](https://www.evernote.com/shard/s17/sh/b42d5cfc-2ea7-48e6-8814-f703de0ca5be/27bc11023d23721061f86d3e871abb5a/res/b9f8e0ac-27fd-4fa6-96f7-892dd31cf94b/skitch.png?resizeSmall&width=832)
-![Restore Modal](http://gyazo.com/94254169aa3734df0110403ade29c63a.png?1361975077)
-
-##Lost Progress
-Some users experience losing progress - tasks they added disappear, things they checked off are unchecked, etc. The most likely culprit for this is having a HabitRPG tab open all day and interacting with it periodically. Due to a [memory leak](https://github.com/lefnire/habitrpg/issues/165), Habit gets restarted every so often (I have a hired team hunting this, rest assured). When the service comes back online, your open tab tries to reconnect to the server - sometimes it succeeds, sometimes is fails. Any data you enter after a failed reconnection gets lost. Until we get the memory leak fixed, the best bet is this: if you're coming back to Habit after while since your last visit, refresh the page before making a bunch of new changes. It really only applies to spaced-out usage, so you don't have to refresh after everything - just if you've been away from the tab for a long time.
-
-Unfortunately, I can't restore this progress. Our database backups are performed twice daily, and I've tried working with multiple people on this - it's excruciatingly time consuming, and never gets them to the restore point they want. Stay tuned on the mem leak as we get that fixed.
-
 ##User not found
 Recently I've been getting a lot of emails about lost accounts. Evidently Express (the part of Derby which, among other things, handles session management) expired sessions for most people recently. As a result, people have had to re-login. Half of the "lost account" cases are people forgetting their username / pw (capitalization is important!) and half actually are victim to an old bug, here's the deets:
 
