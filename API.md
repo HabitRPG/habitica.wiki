@@ -1,4 +1,4 @@
-# TODO:
+# DEPRECATED:
 This document is very out-dated. We need to gut most of it, and move whatever's still useful into https://github.com/HabitRPG/habitrpg/blob/develop/views/static/api.jade
 
 ##Two API Types
