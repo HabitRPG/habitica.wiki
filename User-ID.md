@@ -1,1 +1,0 @@
-moved to http://community.habitrpg.com/content/user-id
