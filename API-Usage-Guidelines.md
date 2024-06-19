@@ -5,7 +5,7 @@ To maintain the best experience for Habitica players, all third-party apps must 
 - Add a condition that stops automatic calls if the action can no longer be completed, such as running out of Mana when using Skills.
 - For automated scripts that run in the background, include a delay of 30 seconds between API calls. This includes POST, PUT, and GET calls. 
 - All API calls must include an "X-Client" header as described below.
-- If your tool will be used by others, its code must be reviewable in a public repository such as[ GitHub](https://habitica.fandom.com/wiki/GitHub).
+- If your tool will be used by others, its code must be reviewable in a public repository such as[ GitHub](https://github.com).
 
 ## X-Client Header
 We require all third-party API requests to include an "X-Client" HTTP header with every API request. This header should contain the tool creator's Habitica UserID and name of the tool in the format "UserID-appname".
