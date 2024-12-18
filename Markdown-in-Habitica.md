@@ -1,17 +1,6 @@
-# Habitica Markdown Guide
 Habitica supports a modified version of Markdown for formatting text and inserting images into tasks, profiles, and messages.
 
 _Note that Markdown formatting may not display as expected on the mobile apps._
-
-## Table of Contents
-- [Headings](#headings)
-- [Styling Text](#styling-text)
-- [Quoting Text](#quoting-text)
-- [Code](#code)
-- [Links](#links)
-- [Images](#images)
-- [Lists](#lists)
-- [Using Emojis](#using-emojis)
 
 ## Headings
 You can create a heading by adding one to three `#` symbols before your heading text. The number of `#` you use will determine the hierarchy and size of the heading.
