@@ -10,7 +10,13 @@ Use the navigation on the side of the page to find sections that may be relevant
    - [Rules for API Calls](https://github.com/HabitRPG/habitica/wiki/API-Usage-Guidelines#rules-for-api-calls)
    - [X-Client Header](https://github.com/HabitRPG/habitica/wiki/API-Usage-Guidelines#x-client-header)
    - [Rate Limiting](https://github.com/HabitRPG/habitica/wiki/API-Usage-Guidelines#rate-limiting)
-2. [Contributing to Habitica] - Coming Soon
+2. [Contributing to Habitica](https://github.com/HabitRPG/habitica/wiki/Contributing-to-Habitica)
+   - [Contributor Tiers](https://github.com/HabitRPG/habitica/wiki/Contributing-to-Habitica#contributor-tiers)
+   - [Tier Rewards](https://github.com/HabitRPG/habitica/wiki/Contributing-to-Habitica#contributor-tier-rewards)
+   - [Types of Contributions: Development(Blacksmiths)](https://github.com/HabitRPG/habitica/wiki/Contributing-to-Habitica#development)
+   - [Types of Contributions: Translation(Linguists)](https://github.com/HabitRPG/habitica/wiki/Contributing-to-Habitica#translation)
+   - [Gaining Tiers: Blacksmiths](https://github.com/HabitRPG/habitica/wiki/Contributing-to-Habitica#blacksmiths)
+   - [Gaining Tiers: Linguists](https://github.com/HabitRPG/habitica/wiki/Contributing-to-Habitica#linguists)
 3. [Setting up Habitica for Local Development](https://github.com/HabitRPG/habitica/wiki/Setting-Up-Habitica-for-Local-Development)
 4. [Markdown in Habitica](https://github.com/HabitRPG/habitica/wiki/Markdown-in-Habitica)
 
