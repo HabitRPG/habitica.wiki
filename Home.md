@@ -1,4 +1,4 @@
-# Welcome to the Habitica wiki!
+## Welcome to the Habitica wiki!
 
 This is where our team will share important information that could be useful for any contributors, 3rd party tool developers, or anyone looking to work with Habitica's open-source code.
 
