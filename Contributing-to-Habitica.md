@@ -33,7 +33,7 @@ Tier 2 Rewards: Animated piece of Crystal Armor and 20 Gems\
 Tier 3 Rewards: Animated Crystal Helm and 30 Gems\
 Tier 4 Rewards: Crystal Blade and 40 Gems\
 Tier 5 Rewards: Crystal Shield and 50 Gems\
-Tier 6 Rewards: Hydra Pet and 60 Gems!\
+Tier 6 Rewards: Hydra Pet and 60 Gems\
 Tier 7 Rewards: This legendary tier has a new reward brewing waiting to be uncovered, and 70 Gems!\
 Special Reward: Animated Critical Hammer of Bug-Crushing weapon for contributors able to resolve critical priority bugs.
 
@@ -81,7 +81,7 @@ Spanish (Spain)\
 Spanish (Latin America)\
 Swedish\
 Turkish\
-Ukrainian\
+Ukrainian
 
 If you want some guidance on how to start translating or have questions regarding the availability of supported languages, you can read more over on the [info tab](https://translate.habitica.com/projects/habitica/#information) on the website where we host our translations.
 
