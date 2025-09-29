@@ -26,7 +26,8 @@ Contributor tiers aren’t just a colorful name, they come with some extra goodi
 
 You’ll also receive some power-up’s that boost the drops you get from completing tasks on Habitica! Each tier grants an additional +2.5% drop chance multiplier and adds +1 to the maximum amount of item drops you can receive each day. 
 
-<img width="640" alt="Rewards for each contributor tier" src="https://github.com/user-attachments/assets/44aadee2-537b-4998-adbc-803eac4d58a1" />
+<img width="640" alt="Rewards for each contributor tier" src="https://github.com/user-attachments/assets/475328bd-e8a8-49b9-aeaa-d226cc5c8a37" />
+
 
 <sub>Tier 1 Rewards: An exclusive Achievement that recognizes you as a contributor to Habitica and 10 Gems\
 Tier 2 Rewards: Animated piece of Crystal Armor and 20 Gems\
@@ -34,7 +35,7 @@ Tier 3 Rewards: Animated Crystal Helm and 30 Gems\
 Tier 4 Rewards: Crystal Blade and 40 Gems\
 Tier 5 Rewards: Crystal Shield and 50 Gems\
 Tier 6 Rewards: Hydra Pet and 60 Gems\
-Tier 7 Rewards: This legendary tier has a new reward brewing waiting to be uncovered, and 70 Gems!\
+Tier 7 Rewards: Hydra Mount and 70 Gems\
 Special Reward: Animated Critical Hammer of Bug-Crushing weapon for contributors able to resolve critical priority bugs.
 
 <sub>_*These rewards have been adjusted to reflect the current requirements for achieving each tier as of 2025._
