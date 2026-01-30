@@ -22,6 +22,7 @@ There are two methods for running the three components of a Habitica install (da
 **All-in-One Docker**: `npm run docker:aio`
 
 **Separate Commands**
+
 Each in its own terminal session, run the following:
 1. `npm run docker:mongo:dev`
 2. `npm run client:dev`
