@@ -2,7 +2,7 @@ Production Habitica runs on Ubuntu Linux, so these instructions are for similar 
 
 ## Initial Setup
 
-1. Install system packages: `sudo apt install -y curl git libkrb5-dev`
+1. Install system packages: `sudo apt install -y curl git libkrb5-dev make g++`
 2. install libssl-1.1:
     * `wget http://archive.ubuntu.com/ubuntu/pool/main/o/openssl/libssl1.1_1.1.1f-1ubuntu2_amd64.deb`
     * `sudo dpkg -i libssl1.1_1.1.1f-1ubuntu2_amd64.deb`
