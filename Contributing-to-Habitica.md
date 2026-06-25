@@ -49,9 +49,9 @@ Our team has specifically picked those issues out as ones that would be high imp
 We aren’t currently accepting pull requests for feature requests or for issues without the “Help Wanted” label. If you find a bug that could use attention, we recommend creating an issue for that bug before submitting a pull request.
 
 ### Translation
-If you’re interested in earning a Linguist tier through translation, help is always needed to update supported languages with the latest additions to the game. Even if a language is finished on one platform, that same language may still need translations on another. 
+If you’re interested in earning a Linguist tier through translation, help is always needed to update supported languages with the latest additions to Habitica. Even if a language is finished on one platform, that same language may still need translations on another. 
 
-We currently support a sizable amount of language options for our playerbase to choose from. If you’re fluent in any of the below languages and want to submit new or improved translations, we encourage you to check out our [translation website.](https://translate.habitica.com/)
+We currently support a sizable amount of language options for our playerbase to choose from. If you’re fluent in any of the below languages and want to submit new or improved translations, we encourage you to check out our [translation website.](https://translate.habitica.com/) Like other contributions, translations should be done by humans, not AI or machine translation services such as Google Translate.
 
 **Languages Currently Accepting Contributions:**\
 Bulgarian\
@@ -84,7 +84,7 @@ Swedish\
 Turkish\
 Ukrainian
 
-If you want some guidance on how to start translating or have questions regarding the availability of supported languages, you can read more over on the [info tab](https://translate.habitica.com/projects/habitica/#information) on the website where we host our translations.
+If you want some guidance on how to start translating or have questions regarding the availability of supported languages, you can read more over on the [Overview tab](https://translate.habitica.com/projects/habitica/#information) on the website where we host our translations.
 
 ## Gaining Contributor Tiers
 The process and requirements for rising through the tiers changes with the type of contribution and the tier you’re currently on. We’ve included some information about these processes below!
