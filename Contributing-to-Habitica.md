@@ -51,7 +51,7 @@ We aren’t currently accepting pull requests for feature requests or for issues
 ### Translation
 If you’re interested in earning a Linguist tier through translation, help is always needed to update supported languages with the latest additions to Habitica. Even if a language is finished on one platform, that same language may still need translations on another. 
 
-We currently support a sizable amount of language options for our playerbase to choose from. If you’re fluent in any of the below languages and want to submit new or improved translations, we encourage you to check out our [translation website.](https://translate.habitica.com/) Like other contributions, translations should be done by humans, not AI or machine translation services such as Google Translate.
+We currently support a sizable amount of language options for our playerbase to choose from. If you’re fluent in any of the below languages and want to submit new or improved translations, we encourage you to check out our [translation website.](https://translate.habitica.com/) Like other contributions, translations should be done by humans. We do not accept AI or machine-assisted translations, such as using Google Translate, for contribution.
 
 **Languages Currently Accepting Contributions:**\
 Bulgarian\
