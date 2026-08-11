@@ -4,7 +4,7 @@ We refer to contributors that have used their development skills to help improve
 
 Contributors that offer their time and skills to the betterment of Habitica are rewarded with community tiers and some special in-game items as they move up the ranks. If you’re interested in becoming a contributor, continue reading below to learn more!
 
-## Pause on Community Pull Requests
+## Pause on Community Pull Requests as of August 4, 2026
 
 The tech landscape is very different from when Habitica first released. Hundreds of thousands of people rely on Habitica, and in order to give them a more stable and cohesive experience, we became more purposeful with the changes we would accept. We limited PRs to issues marked as Help Wanted, and even then often had to deny a PR or devote a considerable amount of development and testing time to be sure everything was good to release.
 
